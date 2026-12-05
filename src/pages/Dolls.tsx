@@ -6,6 +6,7 @@ import type { StatRange } from "../lib/dolls.ts";
 import { buffedPositions } from "../lib/echelon.ts";
 import { fmtInt } from "../lib/format.ts";
 import { DataStamp } from "../components/DataStamp.tsx";
+import { Portrait } from "../components/Portrait.tsx";
 
 type SortKey = "index" | "name" | "rarity" | "dmg" | "acc" | "eva" | "rof" | "hp" | "mov";
 
@@ -129,7 +130,10 @@ export function Dolls() {
             {rows.map((doll) => (
               <tr key={doll.slug}>
                 <td>
-                  <Link to={`/dolls/${doll.slug}`}>{doll.name}</Link>
+                  <span className="doll-name-cell">
+                    <Portrait src={doll.portrait} name={doll.name} />
+                    <Link to={`/dolls/${doll.slug}`}>{doll.name}</Link>
+                  </span>
                 </td>
                 <td className="num faint">{doll.index ?? "—"}</td>
                 <td>

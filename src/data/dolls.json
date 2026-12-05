@@ -19,7 +19,11 @@
    "artist",
    "releasedOnEN"
   ],
-  "note": "Skill text is not captured in v1. The schema leaves room for it without migration."
+  "note": "Skill text is not captured in v1. The schema leaves room for it without migration.",
+  "portraits": {
+   "count": 460,
+   "note": "Self-hosted 100px WebP thumbnails from IOP Wiki (CC BY-SA 3.0). See scripts/fetch-portraits.mjs."
+  }
  },
  "dolls": [
   {
@@ -81,8 +85,8 @@
    "craftTime": "0:50:00",
    "artist": "Saru",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/colt-revolver.webp",
+   "portraitSource": "Colt Revolver S.png",
    "source": "https://iopwiki.com/wiki/Colt%20Revolver"
   },
   {
@@ -144,7 +148,7 @@
    "craftTime": "0:20:00",
    "artist": "Spirtie (Original Artist);</br>; 小星 (Tin Soldier's Big Day)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m1911.webp",
    "portraitSource": "M1911_S.png",
    "source": "https://iopwiki.com/wiki/M1911"
   },
@@ -201,7 +205,7 @@
    "craftTime": "0:40:00",
    "artist": "M.vv",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m9.webp",
    "portraitSource": "M9_S.png",
    "source": "https://iopwiki.com/wiki/M9"
   },
@@ -258,7 +262,7 @@
    "craftTime": null,
    "artist": "REALMBW (Original Artist); 八号地球 (Hunting Time); yoyo (Beauty in the Graveyard)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/python.webp",
    "portraitSource": "Python_S.png",
    "source": "https://iopwiki.com/wiki/Python"
   },
@@ -321,8 +325,8 @@
    "craftTime": "0:20:00",
    "artist": "X布",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/nagant-revolver.webp",
+   "portraitSource": "Nagant Revolver S.png",
    "source": "https://iopwiki.com/wiki/Nagant%20Revolver"
   },
   {
@@ -384,7 +388,7 @@
    "craftTime": "0:45:00",
    "artist": "废人",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/tokarev.webp",
    "portraitSource": "Tokarev_S.png",
    "source": "https://iopwiki.com/wiki/Tokarev"
   },
@@ -447,7 +451,7 @@
    "craftTime": "0:55:00",
    "artist": "鳗鱼子 (Original Artist); _椿日_ (Neural Upgrade, Miss Camellia's Special Service, Brilliance of the Peach Blossoms); 小星 (Witch's Potions Selling Like Hotcakes)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/stechkin.webp",
    "portraitSource": "Stechkin_S.png",
    "source": "https://iopwiki.com/wiki/Stechkin"
   },
@@ -510,7 +514,7 @@
    "craftTime": "0:40:00",
    "artist": "河马 (Original Artist); 豆芽 (Neural Upgrade, A Certain Unscientific Sunflower)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/makarov.webp",
    "portraitSource": "Makarov_S.png",
    "source": "https://iopwiki.com/wiki/Makarov"
   },
@@ -567,7 +571,7 @@
    "craftTime": "0:20:00",
    "artist": "とり",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/p38.webp",
    "portraitSource": "P38_S.png",
    "source": "https://iopwiki.com/wiki/P38"
   },
@@ -640,7 +644,7 @@
    "craftTime": "0:22:00",
    "artist": "堀森 (Original Artist); RIRE (Mach Tempest); 柱柱 (Neural Upgrade, Foliage Romance)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ppk.webp",
    "portraitSource": "PPK_S.png",
    "source": "https://iopwiki.com/wiki/PPK"
   },
@@ -697,7 +701,7 @@
    "craftTime": "0:30:00",
    "artist": "防弹乳牛",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/p08.webp",
    "portraitSource": "P08_S.png",
    "source": "https://iopwiki.com/wiki/P08"
   },
@@ -760,7 +764,7 @@
    "craftTime": "0:30:00",
    "artist": "林檎爱す (Original Artist);</br>; 星迴 (Heart-Stealing Magician)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/c96.webp",
    "portraitSource": "C96_S.png",
    "source": "https://iopwiki.com/wiki/C96"
   },
@@ -823,8 +827,8 @@
    "craftTime": "0:35:00",
    "artist": "莲子",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/type-92.webp",
+   "portraitSource": "Type 92 S.png",
    "source": "https://iopwiki.com/wiki/Type%2092"
   },
   {
@@ -880,8 +884,8 @@
    "craftTime": "0:40:00",
    "artist": "Spirtie (Original Artist); 小星 (Fragrance Papillon)",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/astra-revolver.webp",
+   "portraitSource": "Astra Revolver S.png",
    "source": "https://iopwiki.com/wiki/Astra%20Revolver"
   },
   {
@@ -937,8 +941,8 @@
    "craftTime": null,
    "artist": "Rain Lan",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/glock-17.webp",
+   "portraitSource": "Glock 17 S.png",
    "source": "https://iopwiki.com/wiki/Glock%2017"
   },
   {
@@ -994,7 +998,7 @@
    "craftTime": "2:30:00",
    "artist": "NS (Original Artist); 小枪 (Infernal Hannya)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/thompson.webp",
    "portraitSource": "Thompson_S.png",
    "source": "https://iopwiki.com/wiki/Thompson"
   },
@@ -1051,7 +1055,7 @@
    "craftTime": "1:30:00",
    "artist": "November",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m3.webp",
    "portraitSource": "M3_S.png",
    "source": "https://iopwiki.com/wiki/M3"
   },
@@ -1108,7 +1112,7 @@
    "craftTime": "2:00:00",
    "artist": "SA",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mac-10.webp",
    "portraitSource": "MAC-10_S.png",
    "source": "https://iopwiki.com/wiki/MAC-10"
   },
@@ -1165,7 +1169,7 @@
    "craftTime": null,
    "artist": "NorthAbyssor",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/fmg-9.webp",
    "portraitSource": "FMG-9_S.png",
    "source": "https://iopwiki.com/wiki/FMG-9"
   },
@@ -1222,7 +1226,7 @@
    "craftTime": "2:35:00",
    "artist": "SA (Original Artist) ; RIRE (Hellfire, Sprig in the Snow)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/vector.webp",
    "portraitSource": "Vector_S.png",
    "source": "https://iopwiki.com/wiki/Vector"
   },
@@ -1295,7 +1299,7 @@
    "craftTime": "1:50:00",
    "artist": "和茶",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ppsh-41.webp",
    "portraitSource": "PPSh-41_S.png",
    "source": "https://iopwiki.com/wiki/PPSh-41"
   },
@@ -1352,7 +1356,7 @@
    "craftTime": "2:10:00",
    "artist": "两卡车",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/pps-43.webp",
    "portraitSource": "PPS-43_S.png",
    "source": "https://iopwiki.com/wiki/PPS-43"
   },
@@ -1409,7 +1413,7 @@
    "craftTime": "2:20:00",
    "artist": "NIXOO ; 多尔 (Lullaby Beneath the Light)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/pp-90.webp",
    "portraitSource": "PP-90_S.png",
    "source": "https://iopwiki.com/wiki/PP-90"
   },
@@ -1466,7 +1470,7 @@
    "craftTime": "1:10:00",
    "artist": "NoriZC",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/pp-2000.webp",
    "portraitSource": "PP-2000_S.png",
    "source": "https://iopwiki.com/wiki/PP-2000"
   },
@@ -1523,7 +1527,7 @@
    "craftTime": "1:30:00",
    "artist": "废人",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mp40.webp",
    "portraitSource": "MP40_S.png",
    "source": "https://iopwiki.com/wiki/MP40"
   },
@@ -1586,7 +1590,7 @@
    "craftTime": "2:20:00",
    "artist": "Saru (Original Artist);</br>; 小星 (Good Morning, Lark)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mp5.webp",
    "portraitSource": "MP5_S.png",
    "source": "https://iopwiki.com/wiki/MP5"
   },
@@ -1643,7 +1647,7 @@
    "craftTime": "2:00:00",
    "artist": "SA",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/skorpion.webp",
    "portraitSource": "Skorpion_S.png",
    "source": "https://iopwiki.com/wiki/Skorpion"
   },
@@ -1700,7 +1704,7 @@
    "craftTime": "2:18:00",
    "artist": "戏言咸咸",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mp7.webp",
    "portraitSource": "MP7_S.png",
    "source": "https://iopwiki.com/wiki/MP7"
   },
@@ -1763,8 +1767,8 @@
    "craftTime": "1:40:00",
    "artist": "真名",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/sten-mkii.webp",
+   "portraitSource": "Sten MkII S.png",
    "source": "https://iopwiki.com/wiki/Sten%20MkII"
   },
   {
@@ -1826,7 +1830,7 @@
    "craftTime": "1:30:00",
    "artist": "ALLENES",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/beretta-model-38.webp",
    "portraitSource": "Beretta_Model_38_S.png",
    "source": "https://iopwiki.com/wiki/Beretta%20Model%2038"
   },
@@ -1899,8 +1903,8 @@
    "craftTime": "1:40:00",
    "artist": "死盖 (Original Artist); 人力 (New Maple Silhouette)",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/micro-uzi.webp",
+   "portraitSource": "Micro Uzi S.png",
    "source": "https://iopwiki.com/wiki/Micro%20Uzi"
   },
   {
@@ -1956,7 +1960,7 @@
    "craftTime": "1:20:00",
    "artist": "TAMAXI",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m45.webp",
    "portraitSource": "m45_S.png",
    "source": "https://iopwiki.com/wiki/m45"
   },
@@ -2013,7 +2017,7 @@
    "craftTime": "4:00:00",
    "artist": "哈路卡 (Original Artist); Alize (Letter from the Winter Cypress, Bathed in Starlight, Deer Calls in Winter)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m1-garand.webp",
    "portraitSource": "M1_Garand_S.png",
    "source": "https://iopwiki.com/wiki/M1%20Garand"
   },
@@ -2070,7 +2074,7 @@
    "craftTime": null,
    "artist": "哈路卡",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m1a1.webp",
    "portraitSource": "M1A1_S.png",
    "source": "https://iopwiki.com/wiki/M1A1"
   },
@@ -2127,7 +2131,7 @@
    "craftTime": "4:25:00",
    "artist": "多元菌",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/springfield.webp",
    "portraitSource": "Springfield_S.png",
    "source": "https://iopwiki.com/wiki/Springfield"
   },
@@ -2190,7 +2194,7 @@
    "craftTime": "3:40:00",
    "artist": "Rain Lan (Original Artist); 哈奈鲁 (Tiger Cubs of Prosperity)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m14.webp",
    "portraitSource": "M14_S.png",
    "source": "https://iopwiki.com/wiki/M14"
   },
@@ -2247,7 +2251,7 @@
    "craftTime": null,
    "artist": "卑しい人间",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m21.webp",
    "portraitSource": "M21_S.png",
    "source": "https://iopwiki.com/wiki/M21"
   },
@@ -2310,7 +2314,7 @@
    "craftTime": "4:10:00",
    "artist": "防弹乳牛",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mosin-nagant.webp",
    "portraitSource": "Mosin-Nagant_S.png",
    "source": "https://iopwiki.com/wiki/Mosin-Nagant"
   },
@@ -2367,7 +2371,7 @@
    "craftTime": "3:30:00",
    "artist": "sola7764",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/svt-38.webp",
    "portraitSource": "SVT-38_S.png",
    "source": "https://iopwiki.com/wiki/SVT-38"
   },
@@ -2424,7 +2428,7 @@
    "craftTime": "3:30:00",
    "artist": "phantania",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/simonov.webp",
    "portraitSource": "Simonov_S.png",
    "source": "https://iopwiki.com/wiki/Simonov"
   },
@@ -2481,7 +2485,7 @@
    "craftTime": "4:30:00",
    "artist": "Evan揚 (Original Artist);</br>; Luuuo (Crimson Vortex)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ptrd.webp",
    "portraitSource": "PTRD_S.png",
    "source": "https://iopwiki.com/wiki/PTRD"
   },
@@ -2538,7 +2542,7 @@
    "craftTime": "4:15:00",
    "artist": "幻象黑兔 (Original Artist); 柱柱 (Camellia's Vigil)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/svd.webp",
    "portraitSource": "SVD_S.png",
    "source": "https://iopwiki.com/wiki/SVD"
   },
@@ -2601,7 +2605,7 @@
    "craftTime": "3:40:00",
    "artist": "幻象黑兔",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/sv-98.webp",
    "portraitSource": "SV-98_S.png",
    "source": "https://iopwiki.com/wiki/SV-98"
   },
@@ -2674,7 +2678,7 @@
    "craftTime": "4:40:00",
    "artist": "芙芙酱 (Original Artist); Yukuso (Roses in Hand); RIRE (Neural Upgrade, Foxtrot Round the Corner, Inari at Hatsu-uma Festival)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/kar98k.webp",
    "portraitSource": "Kar98k_S.png",
    "source": "https://iopwiki.com/wiki/Kar98k"
   },
@@ -2731,7 +2735,7 @@
    "craftTime": "3:10:00",
    "artist": "河马 (Original Artist); 星迴 (Rendezvous with a Countess, Dance of Light and Shadow, Hourglass Mirror)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/g43.webp",
    "portraitSource": "G43_S.png",
    "source": "https://iopwiki.com/wiki/G43"
   },
@@ -2788,7 +2792,7 @@
    "craftTime": "4:50:00",
    "artist": "多元菌",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/wa2000.webp",
    "portraitSource": "WA2000_S.png",
    "source": "https://iopwiki.com/wiki/WA2000"
   },
@@ -2861,8 +2865,8 @@
    "craftTime": null,
    "artist": "KAN",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/type-56.webp",
+   "portraitSource": "Type 56 S.png",
    "source": "https://iopwiki.com/wiki/Type%2056"
   },
   {
@@ -2934,7 +2938,7 @@
    "craftTime": "5:00:00",
    "artist": "rei",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/lee-enfield.webp",
    "portraitSource": "Lee-Enfield_S.png",
    "source": "https://iopwiki.com/wiki/Lee-Enfield"
   },
@@ -2997,7 +3001,7 @@
    "craftTime": "3:10:00",
    "artist": "Bison仓鼠",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/fn-49.webp",
    "portraitSource": "FN-49_S.png",
    "source": "https://iopwiki.com/wiki/FN-49"
   },
@@ -3054,7 +3058,7 @@
    "craftTime": "3:20:00",
    "artist": "原子Dan",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/bm59.webp",
    "portraitSource": "BM59_S.png",
    "source": "https://iopwiki.com/wiki/BM59"
   },
@@ -3127,7 +3131,7 @@
    "craftTime": "4:45:00",
    "artist": "RAN",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ntw-20.webp",
    "portraitSource": "NTW-20_S.png",
    "source": "https://iopwiki.com/wiki/NTW-20"
   },
@@ -3184,8 +3188,8 @@
    "craftTime": null,
    "artist": "海猫络合物 (Original Artist); 陆银 (One Who Shows the Way); STAR影法师 (One-Eyed Rabbit Knight); 暖森 (Blazing Sun on the Ruins); umo (Fairy Kingdom Brew); XQ (Special Agent Gets No Day Off)",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/m16a1.webp",
+   "portraitSource": "M16A1 S.png",
    "source": "https://iopwiki.com/wiki/M16A1"
   },
   {
@@ -3247,7 +3251,7 @@
    "craftTime": null,
    "artist": "海猫络合物 (Original Artist); ZAGALA (Neural Upgrade); Nagu (Determiner of Time); STAR影法师 (A Girl's Hot Air Balloon Adventure); 暖森 (Sunshine through the Pines); umo (Fluffy Fruit Tea)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m4a1.webp",
    "portraitSource": "M4A1_S.png",
    "source": "https://iopwiki.com/wiki/M4A1"
   },
@@ -3310,7 +3314,7 @@
    "craftTime": null,
    "artist": "海猫络合物 (Original Artist); ZAGALA (Neural Upgrade); 八号地球 (Cocktail Party Exterminator); STAR影法师 (The Guarded Beloved); 暖森 (Birdsong in the Woods); Su (Resurrection Repairer Jr); umo (Racing Parfait)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m4-sopmod-ii.webp",
    "portraitSource": "M4_SOPMOD_II_S.png",
    "source": "https://iopwiki.com/wiki/M4%20SOPMOD%20II"
   },
@@ -3373,8 +3377,8 @@
    "craftTime": null,
    "artist": "LIN+ (Original Artist); STAR影法师 (Top Hat Drifting to the Flowers); 暖森 (Breeze on a Spring Day); umo (Owl Latte)",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/st-ar-15.webp",
+   "portraitSource": "ST AR-15 S.png",
    "source": "https://iopwiki.com/wiki/ST%20AR-15"
   },
   {
@@ -3430,7 +3434,7 @@
    "craftTime": "3:20:00",
    "artist": "厕所董事长 (Original Artist); 音符 (Lord of War)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ak-47.webp",
    "portraitSource": "AK-47_S.png",
    "source": "https://iopwiki.com/wiki/AK-47"
   },
@@ -3487,7 +3491,7 @@
    "craftTime": null,
    "artist": "音符",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ak-74u.webp",
    "portraitSource": "AK-74U_S.png",
    "source": "https://iopwiki.com/wiki/AK-74U"
   },
@@ -3560,8 +3564,8 @@
    "craftTime": "3:30:00",
    "artist": "防弹乳牛",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/as-val.webp",
+   "portraitSource": "AS Val S.png",
    "source": "https://iopwiki.com/wiki/AS%20Val"
   },
   {
@@ -3633,7 +3637,7 @@
    "craftTime": "3:00:00",
    "artist": "八才 (Original Artist); dttto (Detective's Sidekick)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/stg44.webp",
    "portraitSource": "StG44_S.png",
    "source": "https://iopwiki.com/wiki/StG44"
   },
@@ -3690,7 +3694,7 @@
    "craftTime": "4:05:00",
    "artist": "NS (Original); 小枪 (Universal Express)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/g41.webp",
    "portraitSource": "G41_S.png",
    "source": "https://iopwiki.com/wiki/G41"
   },
@@ -3763,7 +3767,7 @@
    "craftTime": "2:50:00",
    "artist": "PHI",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/g3.webp",
    "portraitSource": "G3_S.png",
    "source": "https://iopwiki.com/wiki/G3"
   },
@@ -3826,8 +3830,8 @@
    "craftTime": "3:40:00",
    "artist": "薯子Imoko",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/g36.webp",
+   "portraitSource": "G36 S.png",
    "source": "https://iopwiki.com/wiki/G36"
   },
   {
@@ -3899,7 +3903,7 @@
    "craftTime": "3:55:00",
    "artist": "NIXOO (Original Artist); STAR影法师 (Primrose-Flavored Foil Candy); -- (Percussion Bolero); umo (White Negroni)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/hk416.webp",
    "portraitSource": "HK416_S.png",
    "source": "https://iopwiki.com/wiki/HK416"
   },
@@ -3972,8 +3976,8 @@
    "craftTime": "3:25:00",
    "artist": "CanceR",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/type-56-1.webp",
+   "portraitSource": "Type 56-1 S.png",
    "source": "https://iopwiki.com/wiki/Type%2056-1"
   },
   {
@@ -4029,7 +4033,7 @@
    "craftTime": "2:50:00",
    "artist": "MKiiiiii",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/l85a1.webp",
    "portraitSource": "L85A1_S.png",
    "source": "https://iopwiki.com/wiki/L85A1"
   },
@@ -4086,7 +4090,7 @@
    "craftTime": "3:30:00",
    "artist": "KY",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/famas.webp",
    "portraitSource": "FAMAS_S.png",
    "source": "https://iopwiki.com/wiki/FAMAS"
   },
@@ -4143,7 +4147,7 @@
    "craftTime": "3:20:00",
    "artist": "麻将",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/fnc.webp",
    "portraitSource": "FNC_S.png",
    "source": "https://iopwiki.com/wiki/FNC"
   },
@@ -4216,7 +4220,7 @@
    "craftTime": "2:40:00",
    "artist": "lyo",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/galil.webp",
    "portraitSource": "Galil_S.png",
    "source": "https://iopwiki.com/wiki/Galil"
   },
@@ -4273,7 +4277,7 @@
    "craftTime": "3:30:00",
    "artist": "木shiyo",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/tar-21.webp",
    "portraitSource": "TAR-21_S.png",
    "source": "https://iopwiki.com/wiki/TAR-21"
   },
@@ -4330,7 +4334,7 @@
    "craftTime": null,
    "artist": "芙芙酱 (Original Artist); RIRE (Funeral Array, Blue Meditation<ref>[https://www.weibo.com/2958956203/NxomQnh1n Weibo]</ref>)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/aug.webp",
    "portraitSource": "AUG_S.png",
    "source": "https://iopwiki.com/wiki/AUG"
   },
@@ -4387,7 +4391,7 @@
    "craftTime": "2:40:00",
    "artist": "Spirtie",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/sig-510.webp",
    "portraitSource": "SIG-510_S.png",
    "source": "https://iopwiki.com/wiki/SIG-510"
   },
@@ -4450,7 +4454,7 @@
    "craftTime": "6:25:00",
    "artist": "水乌龟,",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m1918.webp",
    "portraitSource": "M1918_S.png",
    "source": "https://iopwiki.com/wiki/M1918"
   },
@@ -4507,7 +4511,7 @@
    "craftTime": "6:10:00",
    "artist": "15K (Original Artist); 染羽 (Blazing Tarmac)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m2hb.webp",
    "portraitSource": "M2HB_S.png",
    "source": "https://iopwiki.com/wiki/M2HB"
   },
@@ -4564,7 +4568,7 @@
    "craftTime": "6:10:00",
    "artist": "ミカピカゾ",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m60.webp",
    "portraitSource": "M60_S.png",
    "source": "https://iopwiki.com/wiki/M60"
   },
@@ -4621,8 +4625,8 @@
    "craftTime": null,
    "artist": "雪樱樱",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/m249-saw.webp",
+   "portraitSource": "M249 SAW S.png",
    "source": "https://iopwiki.com/wiki/M249%20SAW"
   },
   {
@@ -4694,7 +4698,7 @@
    "craftTime": "5:40:00",
    "artist": "AS109",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m1919a4.webp",
    "portraitSource": "M1919A4_S.png",
    "source": "https://iopwiki.com/wiki/M1919A4"
   },
@@ -4757,7 +4761,7 @@
    "craftTime": "5:10:00",
    "artist": "RFF",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/lwmmg.webp",
    "portraitSource": "LWMMG_S.png",
    "source": "https://iopwiki.com/wiki/LWMMG"
   },
@@ -4814,7 +4818,7 @@
    "craftTime": "5:00:00",
    "artist": "BIBIA (Original Artist);</br >; YoYo (Coiling Morning Glory)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/dp28.webp",
    "portraitSource": "DP28_S.png",
    "source": "https://iopwiki.com/wiki/DP28"
   },
@@ -4871,7 +4875,7 @@
    "craftTime": null,
    "artist": "Sam_Ashton",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/rpd.webp",
    "portraitSource": "RPD_S.png",
    "source": "https://iopwiki.com/wiki/RPD"
   },
@@ -4928,7 +4932,7 @@
    "craftTime": "6:30:00",
    "artist": "木shiyo",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/pk.webp",
    "portraitSource": "PK_S.png",
    "source": "https://iopwiki.com/wiki/PK"
   },
@@ -4985,7 +4989,7 @@
    "craftTime": "5:50:00",
    "artist": "Spirtie (Original Artist); Alize (Witch in Apprenticeship)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mg42.webp",
    "portraitSource": "MG42_S.png",
    "source": "https://iopwiki.com/wiki/MG42"
   },
@@ -5042,7 +5046,7 @@
    "craftTime": "5:00:00",
    "artist": "Spirtie",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mg34.webp",
    "portraitSource": "MG34_S.png",
    "source": "https://iopwiki.com/wiki/MG34"
   },
@@ -5115,7 +5119,7 @@
    "craftTime": "6:30:00",
    "artist": "猫头神",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mg3.webp",
    "portraitSource": "MG3_S.png",
    "source": "https://iopwiki.com/wiki/MG3"
   },
@@ -5178,7 +5182,7 @@
    "craftTime": "5:20:00",
    "artist": "废人",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/bren.webp",
    "portraitSource": "Bren_S.png",
    "source": "https://iopwiki.com/wiki/Bren"
   },
@@ -5235,7 +5239,7 @@
    "craftTime": "0:25:00",
    "artist": "Bison仓鼠",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/fnp-9.webp",
    "portraitSource": "FNP-9_S.png",
    "source": "https://iopwiki.com/wiki/FNP-9"
   },
@@ -5298,7 +5302,7 @@
    "craftTime": "0:25:00",
    "artist": "XQ",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mp-446.webp",
    "portraitSource": "MP-446_S.png",
    "source": "https://iopwiki.com/wiki/MP-446"
   },
@@ -5355,7 +5359,7 @@
    "craftTime": "1:20:00",
    "artist": "MKiiiiii",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/spectre-m4.webp",
    "portraitSource": "Spectre_M4_S.png",
    "source": "https://iopwiki.com/wiki/Spectre%20M4"
   },
@@ -5418,7 +5422,7 @@
    "craftTime": "1:10:00",
    "artist": "Ki桑",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/idw.webp",
    "portraitSource": "IDW_S.png",
    "source": "https://iopwiki.com/wiki/IDW"
   },
@@ -5481,7 +5485,7 @@
    "craftTime": "1:25:00",
    "artist": "小迪",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/type-64.webp",
    "portraitSource": "Type_64_S.png",
    "source": "https://iopwiki.com/wiki/Type%2064"
   },
@@ -5554,7 +5558,7 @@
    "craftTime": "3:50:00",
    "artist": "团子",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/hanyang-type-88.webp",
    "portraitSource": "Hanyang_Type_88_S.png",
    "source": "https://iopwiki.com/wiki/Hanyang%20Type%2088"
   },
@@ -5611,7 +5615,7 @@
    "craftTime": "1:10:00",
    "artist": "REALMBW ; RIRE (contribution on Elite On Patrol)<ref>[https://weibo.com/2958956203/NxomQnh1n Weibo]</ref>",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/grizzly-mkv.webp",
    "portraitSource": "Grizzly_MkV_S.png",
    "source": "https://iopwiki.com/wiki/Grizzly%20MkV"
   },
@@ -5684,7 +5688,7 @@
    "craftTime": "1:05:00",
    "artist": "音符 (Original Artist); 八号地球 (Neural Upgrade, Warbler and the Rose, Elegant Tea Doesn't Lose To Snow, Headbanger Syndrome)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m950a.webp",
    "portraitSource": "M950A_S.png",
    "source": "https://iopwiki.com/wiki/M950A"
   },
@@ -5741,7 +5745,7 @@
    "craftTime": null,
    "artist": "麻将",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/spp-1.webp",
    "portraitSource": "SPP-1_S.png",
    "source": "https://iopwiki.com/wiki/SPP-1"
   },
@@ -5798,7 +5802,7 @@
    "craftTime": "0:50:00",
    "artist": "雪樱樱 (Original Artist);</br>; YeoNwa (Gift in Red Velvet)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mk23.webp",
    "portraitSource": "Mk23_S.png",
    "source": "https://iopwiki.com/wiki/Mk23"
   },
@@ -5855,7 +5859,7 @@
    "craftTime": "0:55:00",
    "artist": "Saru",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/p7.webp",
    "portraitSource": "P7_S.png",
    "source": "https://iopwiki.com/wiki/P7"
   },
@@ -5918,7 +5922,7 @@
    "craftTime": "2:15:00",
    "artist": "ZAGALA (Original Artist); GINGALA (Neural Upgrade, Wayfarer of the Profound); STAR影法师 (Wish-Giving Fireworks Magician); -- (Canary Bolero); umo (Bee's Knees)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ump9.webp",
    "portraitSource": "UMP9_S.png",
    "source": "https://iopwiki.com/wiki/UMP9"
   },
@@ -5975,7 +5979,7 @@
    "craftTime": null,
    "artist": "Renatus.Z (Original Artist); STAR影法师 (Wish-Protecting Maiden of Shadows); -- (Klein Space Prelude); umo (Moon River)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ump40.webp",
    "portraitSource": "UMP40_S.png",
    "source": "https://iopwiki.com/wiki/UMP40"
   },
@@ -6038,7 +6042,7 @@
    "craftTime": "2:15:00",
    "artist": "ZAGALA (Original Artist); STAR影法师 (Hopeful Fireworks Magician); K箱 (Lonely Traveller of Eternity); -- (Whirling Penrose); umo (Corona Sunset)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ump45.webp",
    "portraitSource": "UMP45_S.png",
    "source": "https://iopwiki.com/wiki/UMP45"
   },
@@ -6101,7 +6105,7 @@
    "craftTime": "2:30:00",
    "artist": "Parsley",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/g36c.webp",
    "portraitSource": "G36C_S.png",
    "source": "https://iopwiki.com/wiki/G36C"
   },
@@ -6158,7 +6162,7 @@
    "craftTime": "3:10:00",
    "artist": "林檎爱す",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ots-12.webp",
    "portraitSource": "OTs-12_S.png",
    "source": "https://iopwiki.com/wiki/OTs-12"
   },
@@ -6215,7 +6219,7 @@
    "craftTime": "3:45:00",
    "artist": "水乌龟",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/fal.webp",
    "portraitSource": "FAL_S.png",
    "source": "https://iopwiki.com/wiki/FAL"
   },
@@ -6272,7 +6276,7 @@
    "craftTime": "2:45:00",
    "artist": "hanasa",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/f2000.webp",
    "portraitSource": "F2000_S.png",
    "source": "https://iopwiki.com/wiki/F2000"
   },
@@ -6329,7 +6333,7 @@
    "craftTime": null,
    "artist": "木子翔",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/cz-805.webp",
    "portraitSource": "CZ-805_S.png",
    "source": "https://iopwiki.com/wiki/CZ-805"
   },
@@ -6386,7 +6390,7 @@
    "craftTime": "6:45:00",
    "artist": "音符 (Original Artist); Mxixi (Dark Tea Stalks); 二花 (Snowmelt Blossom) <ref>[https://www.weibo.com/5700155016/QkWum0m7v Weibo]</ref>",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mg5.webp",
    "portraitSource": "MG5_S.png",
    "source": "https://iopwiki.com/wiki/MG5"
   },
@@ -6443,7 +6447,7 @@
    "craftTime": "4:50:00",
    "artist": "叽困",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/fg42.webp",
    "portraitSource": "FG42_S.png",
    "source": "https://iopwiki.com/wiki/FG42"
   },
@@ -6500,7 +6504,7 @@
    "craftTime": "4:50:00",
    "artist": "Lino",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/aat-52.webp",
    "portraitSource": "AAT-52_S.png",
    "source": "https://iopwiki.com/wiki/AAT-52"
   },
@@ -6557,7 +6561,7 @@
    "craftTime": "6:35:00",
    "artist": "十月十日奏",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/negev.webp",
    "portraitSource": "Negev_S.png",
    "source": "https://iopwiki.com/wiki/Negev"
   },
@@ -6614,7 +6618,7 @@
    "craftTime": null,
    "artist": "能登鹤",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/serdyukov.webp",
    "portraitSource": "Serdyukov_S.png",
    "source": "https://iopwiki.com/wiki/Serdyukov"
   },
@@ -6687,7 +6691,7 @@
    "craftTime": "1:00:00",
    "artist": "エロ牛",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/welrod-mkii.webp",
    "portraitSource": "Welrod_MkII_S.png",
    "source": "https://iopwiki.com/wiki/Welrod%20MkII"
   },
@@ -6760,7 +6764,7 @@
    "craftTime": "2:25:00",
    "artist": "Anmi",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/suomi.webp",
    "portraitSource": "Suomi_S.png",
    "source": "https://iopwiki.com/wiki/Suomi"
   },
@@ -6817,8 +6821,8 @@
    "craftTime": "2:05:00",
    "artist": "ALLENES",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/z-62.webp",
+   "portraitSource": "Z-62 S.png",
    "source": "https://iopwiki.com/wiki/Z-62"
   },
   {
@@ -6874,7 +6878,7 @@
    "craftTime": "4:20:00",
    "artist": "CanceR",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/psg-1.webp",
    "portraitSource": "PSG-1_S.png",
    "source": "https://iopwiki.com/wiki/PSG-1"
   },
@@ -6931,7 +6935,7 @@
    "craftTime": "3:35:00",
    "artist": "防弹乳牛",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/9a-91.webp",
    "portraitSource": "9A-91_S.png",
    "source": "https://iopwiki.com/wiki/9A-91"
   },
@@ -6988,7 +6992,7 @@
    "craftTime": null,
    "artist": "ASK",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ots-14.webp",
    "portraitSource": "OTs-14_S.png",
    "source": "https://iopwiki.com/wiki/OTs-14"
   },
@@ -7045,7 +7049,7 @@
    "craftTime": "3:15:00",
    "artist": "死盖",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/arx-160.webp",
    "portraitSource": "ARX-160_S.png",
    "source": "https://iopwiki.com/wiki/ARX-160"
   },
@@ -7102,7 +7106,7 @@
    "craftTime": "6:20:00",
    "artist": "SA (Original Artist); 山河草莓 (Smoke Signal); yoyo (Catcher in the Banquet, Culprit of Love-Sickness)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mk48.webp",
    "portraitSource": "Mk48_S.png",
    "source": "https://iopwiki.com/wiki/Mk48"
   },
@@ -7175,7 +7179,7 @@
    "craftTime": "4:04:00",
    "artist": "音符 (Original Artist); 陆银 (Neural Upgrade, Lucky Rat's Lazy Spring); STAR影法师 (The Rex Rabbit In Search of Courage); -- (Chaotic Symphony); GINAGALA (Autumn Nap As You Will XI); umo (Mind Eraser); 脆皮炸虾球 (Fluffy Dumptruck)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/g11.webp",
    "portraitSource": "G11_S.png",
    "source": "https://iopwiki.com/wiki/G11"
   },
@@ -7232,7 +7236,7 @@
    "craftTime": "0:35:00",
    "artist": "真名",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/p99.webp",
    "portraitSource": "P99_S.png",
    "source": "https://iopwiki.com/wiki/P99"
   },
@@ -7305,8 +7309,8 @@
    "craftTime": null,
    "artist": "受菟",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/super-sass.webp",
+   "portraitSource": "Super SASS S.png",
    "source": "https://iopwiki.com/wiki/Super%20SASS"
   },
   {
@@ -7378,7 +7382,7 @@
    "craftTime": "6:40:00",
    "artist": "neco",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mg4.webp",
    "portraitSource": "MG4_S.png",
    "source": "https://iopwiki.com/wiki/MG4"
   },
@@ -7435,7 +7439,7 @@
    "craftTime": "1:05:00",
    "artist": "音符 ; 二花 (Nightstalker Beneath the Crimson Moon)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/nz75.webp",
    "portraitSource": "NZ75_S.png",
    "source": "https://iopwiki.com/wiki/NZ75"
   },
@@ -7508,7 +7512,7 @@
    "craftTime": "2:35:00",
    "artist": "防弹乳牛",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/type-79.webp",
    "portraitSource": "Type_79_S.png",
    "source": "https://iopwiki.com/wiki/Type%2079"
   },
@@ -7565,7 +7569,7 @@
    "craftTime": "4:55:00",
    "artist": "Saru",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m99.webp",
    "portraitSource": "M99_S.png",
    "source": "https://iopwiki.com/wiki/M99"
   },
@@ -7622,7 +7626,7 @@
    "craftTime": "3:50:00",
    "artist": "木shiyo (Original Artist); GINGALA (Pure White Graduation); 鳩山井鶴 (Prairie Gentian and Her Season, White Lotus in Limpid Waters, Kite Flyer in Spring)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/type-95.webp",
    "portraitSource": "Type_95_S.png",
    "source": "https://iopwiki.com/wiki/Type%2095"
   },
@@ -7679,7 +7683,7 @@
    "craftTime": "3:50:00",
    "artist": "木shiyo (Original Artist); Nagu (The 'Late to School' Performance, Gretel the Witch, Prayers in the Wind)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/type-97.webp",
    "portraitSource": "Type_97_S.png",
    "source": "https://iopwiki.com/wiki/Type%2097"
   },
@@ -7742,8 +7746,8 @@
    "craftTime": null,
    "artist": "钉田西瓜",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/evo-3.webp",
+   "portraitSource": "EVO 3 S.png",
    "source": "https://iopwiki.com/wiki/EVO%203"
   },
   {
@@ -7799,8 +7803,8 @@
    "craftTime": null,
    "artist": "麻将",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/type-59.webp",
+   "portraitSource": "Type 59 S.png",
    "source": "https://iopwiki.com/wiki/Type%2059"
   },
   {
@@ -7856,8 +7860,8 @@
    "craftTime": "2:45:00",
    "artist": "TOMATO",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/type-63.webp",
+   "portraitSource": "Type 63 S.png",
    "source": "https://iopwiki.com/wiki/Type%2063"
   },
   {
@@ -7913,7 +7917,7 @@
    "craftTime": null,
    "artist": "NoriZC",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ar70.webp",
    "portraitSource": "AR70_S.png",
    "source": "https://iopwiki.com/wiki/AR70"
   },
@@ -7970,7 +7974,7 @@
    "craftTime": "2:33:00",
    "artist": "熊猫印象",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/sr-3mp.webp",
    "portraitSource": "SR-3MP_S.png",
    "source": "https://iopwiki.com/wiki/SR-3MP"
   },
@@ -8043,7 +8047,7 @@
    "craftTime": null,
    "artist": "八才 ; 多尔 (costume4)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/pp-19.webp",
    "portraitSource": "PP-19_S.png",
    "source": "https://iopwiki.com/wiki/PP-19"
   },
@@ -8100,7 +8104,7 @@
    "craftTime": "2:18:00",
    "artist": "熊猫印象",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/pp-19-01.webp",
    "portraitSource": "PP-19-01_S.png",
    "source": "https://iopwiki.com/wiki/PP-19-01"
   },
@@ -8157,7 +8161,7 @@
    "craftTime": null,
    "artist": "羽中 ; yoyo (6P62's Offer,<ref>[https://weibo.com/6110477704/OchIrxeSo Weibo]</ref> costume3)<ref>[https://weibo.com/6110477704/P7zFolz4T Weibo]</ref>",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/6p62.webp",
    "portraitSource": "6P62_S.png",
    "source": "https://iopwiki.com/wiki/6P62"
   },
@@ -8214,8 +8218,8 @@
    "craftTime": "0:28:00",
    "artist": "林大B (Original Artist);</br>; 小星 (Velvet Shortcake)",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/bren-ten.webp",
+   "portraitSource": "Bren Ten S.png",
    "source": "https://iopwiki.com/wiki/Bren%20Ten"
   },
   {
@@ -8271,7 +8275,7 @@
    "craftTime": null,
    "artist": "sola7764",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/psm.webp",
    "portraitSource": "PSM_S.png",
    "source": "https://iopwiki.com/wiki/PSM"
   },
@@ -8328,8 +8332,8 @@
    "craftTime": "0:28:00",
    "artist": "哈路卡",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/usp-compact.webp",
+   "portraitSource": "USP Compact S.png",
    "source": "https://iopwiki.com/wiki/USP%20Compact"
   },
   {
@@ -8385,7 +8389,7 @@
    "craftTime": null,
    "artist": "水乌龟",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/five-seven.webp",
    "portraitSource": "Five-seveN_S.png",
    "source": "https://iopwiki.com/wiki/Five-seveN"
   },
@@ -8448,7 +8452,7 @@
    "craftTime": null,
    "artist": "海猫络合物 (Original Artist); 小枪 (Neural Upgrade); -- (Rule Enforcer); STAR影法师 (Defender in the Rye); 暖森 (Molten Moon in the Water, Monochrome Jungle Bird); umo (Sakura Milkshake)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ro635.webp",
    "portraitSource": "RO635_S.png",
    "source": "https://iopwiki.com/wiki/RO635"
   },
@@ -8505,7 +8509,7 @@
    "craftTime": null,
    "artist": "麻将",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mt-9.webp",
    "portraitSource": "MT-9_S.png",
    "source": "https://iopwiki.com/wiki/MT-9"
   },
@@ -8562,7 +8566,7 @@
    "craftTime": "3:50:00",
    "artist": "rosele",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ots-44.webp",
    "portraitSource": "OTs-44_S.png",
    "source": "https://iopwiki.com/wiki/OTs-44"
   },
@@ -8619,7 +8623,7 @@
    "craftTime": "4:20:00",
    "artist": "エロ牛",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/g28.webp",
    "portraitSource": "G28_S.png",
    "source": "https://iopwiki.com/wiki/G28"
   },
@@ -8676,7 +8680,7 @@
    "craftTime": null,
    "artist": "拿铁",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ssg-69.webp",
    "portraitSource": "SSG_69_S.png",
    "source": "https://iopwiki.com/wiki/SSG%2069"
   },
@@ -8733,8 +8737,8 @@
    "craftTime": "4:52:00",
    "artist": "十月十日奏",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/iws-2000.webp",
+   "portraitSource": "IWS 2000 S.png",
    "source": "https://iopwiki.com/wiki/IWS%202000"
   },
   {
@@ -8790,7 +8794,7 @@
    "craftTime": "6:20:00",
    "artist": "RAN",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/aek-999.webp",
    "portraitSource": "AEK-999_S.png",
    "source": "https://iopwiki.com/wiki/AEK-999"
   },
@@ -8847,7 +8851,7 @@
    "craftTime": "2:18:00",
    "artist": "八云玖",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/shipka.webp",
    "portraitSource": "Shipka_S.png",
    "source": "https://iopwiki.com/wiki/Shipka"
   },
@@ -8904,7 +8908,7 @@
    "craftTime": null,
    "artist": "REALMBW",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m1887.webp",
    "portraitSource": "M1887_S.png",
    "source": "https://iopwiki.com/wiki/M1887"
   },
@@ -8977,7 +8981,7 @@
    "craftTime": "7:30:00",
    "artist": "小迪",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m1897.webp",
    "portraitSource": "M1897_S.png",
    "source": "https://iopwiki.com/wiki/M1897"
   },
@@ -9034,7 +9038,7 @@
    "craftTime": "7:45:00",
    "artist": "Rain Lan (Original Artist); 哈奈鲁 (A Long Vacation With Ithaca)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m37.webp",
    "portraitSource": "M37_S.png",
    "source": "https://iopwiki.com/wiki/M37"
   },
@@ -9097,7 +9101,7 @@
    "craftTime": "7:20:00",
    "artist": "Ki桑",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m500.webp",
    "portraitSource": "M500_S.png",
    "source": "https://iopwiki.com/wiki/M500"
   },
@@ -9154,7 +9158,7 @@
    "craftTime": "7:40:00",
    "artist": "防弹乳牛",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m590.webp",
    "portraitSource": "M590_S.png",
    "source": "https://iopwiki.com/wiki/M590"
   },
@@ -9211,7 +9215,7 @@
    "craftTime": "7:50:00",
    "artist": "废人",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/super-shorty.webp",
    "portraitSource": "Super-Shorty_S.png",
    "source": "https://iopwiki.com/wiki/Super-Shorty"
   },
@@ -9268,7 +9272,7 @@
    "craftTime": "8:00:00",
    "artist": "neco",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ksg.webp",
    "portraitSource": "KSG_S.png",
    "source": "https://iopwiki.com/wiki/KSG"
   },
@@ -9325,7 +9329,7 @@
    "craftTime": "7:25:00",
    "artist": "死盖",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ks-23.webp",
    "portraitSource": "KS-23_S.png",
    "source": "https://iopwiki.com/wiki/KS-23"
   },
@@ -9398,7 +9402,7 @@
    "craftTime": "7:30:00",
    "artist": "Bison仓鼠",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/rmb-93.webp",
    "portraitSource": "RMB-93_S.png",
    "source": "https://iopwiki.com/wiki/RMB-93"
   },
@@ -9455,7 +9459,7 @@
    "craftTime": "8:05:00",
    "artist": "防弹乳牛 (Original Artist);</br>; yoyo (Cleansing Waves in a Shallow Pool)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/saiga-12.webp",
    "portraitSource": "Saiga-12_S.png",
    "source": "https://iopwiki.com/wiki/Saiga-12"
   },
@@ -9528,8 +9532,8 @@
    "craftTime": null,
    "artist": "河马 (Original Artist); 豆芽 (Neural Upgrade, Cunning Plan 97, Drunken Petals Underfoot, Truth Serum Abuser)",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/type-97-shotgun.webp",
+   "portraitSource": "Type 97 Shotgun S.png",
    "source": "https://iopwiki.com/wiki/Type%2097%20Shotgun"
   },
   {
@@ -9601,7 +9605,7 @@
    "craftTime": "7:40:00",
    "artist": "洲川Terras ; yoyo (costume4)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/spas-12.webp",
    "portraitSource": "SPAS-12_S.png",
    "source": "https://iopwiki.com/wiki/SPAS-12"
   },
@@ -9658,7 +9662,7 @@
    "craftTime": "8:12:00",
    "artist": "Silverwing",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/aa-12.webp",
    "portraitSource": "AA-12_S.png",
    "source": "https://iopwiki.com/wiki/AA-12"
   },
@@ -9715,7 +9719,7 @@
    "craftTime": "8:06:00",
    "artist": "nineo",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/fp-6.webp",
    "portraitSource": "FP-6_S.png",
    "source": "https://iopwiki.com/wiki/FP-6"
   },
@@ -9772,7 +9776,7 @@
    "craftTime": "7:14:00",
    "artist": "DDAL",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m1014.webp",
    "portraitSource": "M1014_S.png",
    "source": "https://iopwiki.com/wiki/M1014"
   },
@@ -9829,7 +9833,7 @@
    "craftTime": null,
    "artist": "音符 (Original Artist);</br>; -- (CZ75 Does Not Work Overtime)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/cz75.webp",
    "portraitSource": "CZ75_S.png",
    "source": "https://iopwiki.com/wiki/CZ75"
   },
@@ -9886,7 +9890,7 @@
    "craftTime": null,
    "artist": "雪樱樱 (Original Artist);</br>; 巫目目 (Tangerine Fragrance)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/hk45.webp",
    "portraitSource": "HK45_S.png",
    "source": "https://iopwiki.com/wiki/HK45"
   },
@@ -9943,7 +9947,7 @@
    "craftTime": "0:52:00",
    "artist": "Skade",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/spitfire.webp",
    "portraitSource": "Spitfire_S.png",
    "source": "https://iopwiki.com/wiki/Spitfire"
   },
@@ -10000,7 +10004,7 @@
    "craftTime": null,
    "artist": "幻象黑兔",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/scw.webp",
    "portraitSource": "SCW_S.png",
    "source": "https://iopwiki.com/wiki/SCW"
   },
@@ -10057,7 +10061,7 @@
    "craftTime": null,
    "artist": "仙女V",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ash-12-7.webp",
    "portraitSource": "ASh-12.7_S.png",
    "source": "https://iopwiki.com/wiki/ASh-12.7"
   },
@@ -10120,7 +10124,7 @@
    "craftTime": "3:40:00",
    "artist": "rei",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ribeyrolles.webp",
    "portraitSource": "Ribeyrolles_S.png",
    "source": "https://iopwiki.com/wiki/Ribeyrolles"
   },
@@ -10177,7 +10181,7 @@
    "craftTime": "3:58:00",
    "artist": "Anmi",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/rfb.webp",
    "portraitSource": "RFB_S.png",
    "source": "https://iopwiki.com/wiki/RFB"
   },
@@ -10234,7 +10238,7 @@
    "craftTime": "6:50:00",
    "artist": "虎三",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/pkp.webp",
    "portraitSource": "PKP_S.png",
    "source": "https://iopwiki.com/wiki/PKP"
   },
@@ -10291,8 +10295,8 @@
    "craftTime": null,
    "artist": "八才",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/type-81-carbine.webp",
+   "portraitSource": "Type 81 Carbine S.png",
    "source": "https://iopwiki.com/wiki/Type%2081%20Carbine"
   },
   {
@@ -10348,7 +10352,7 @@
    "craftTime": null,
    "artist": "Saru",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/art556.webp",
    "portraitSource": "ART556_S.png",
    "source": "https://iopwiki.com/wiki/ART556"
   },
@@ -10405,7 +10409,7 @@
    "craftTime": null,
    "artist": "废人",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/tmp.webp",
    "portraitSource": "TMP_S.png",
    "source": "https://iopwiki.com/wiki/TMP"
   },
@@ -10462,7 +10466,7 @@
    "craftTime": null,
    "artist": "水熊",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/klin.webp",
    "portraitSource": "KLIN_S.png",
    "source": "https://iopwiki.com/wiki/KLIN"
   },
@@ -10535,7 +10539,7 @@
    "craftTime": "1:50:00",
    "artist": "Ki桑",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/f1.webp",
    "portraitSource": "F1_S.png",
    "source": "https://iopwiki.com/wiki/F1"
   },
@@ -10592,7 +10596,7 @@
    "craftTime": null,
    "artist": "liduke (Original Artist);</br>; 小枪 (Daybreak's Whisper)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/dsr-50.webp",
    "portraitSource": "DSR-50_S.png",
    "source": "https://iopwiki.com/wiki/DSR-50"
   },
@@ -10649,7 +10653,7 @@
    "craftTime": "4:30:00",
    "artist": "nineo",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/pzb-39.webp",
    "portraitSource": "PzB39_S.png",
    "source": "https://iopwiki.com/wiki/PzB%2039"
   },
@@ -10706,7 +10710,7 @@
    "craftTime": "3:48:00",
    "artist": "Krenz",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/t91.webp",
    "portraitSource": "T91_S.png",
    "source": "https://iopwiki.com/wiki/T91"
   },
@@ -10763,7 +10767,7 @@
    "craftTime": null,
    "artist": "zui",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/wz-29.webp",
    "portraitSource": "wz.29_S.png",
    "source": "https://iopwiki.com/wiki/wz.29"
   },
@@ -10820,7 +10824,7 @@
    "craftTime": "1:02:00",
    "artist": "細重ソウジ",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/contender.webp",
    "portraitSource": "Contender_S.png",
    "source": "https://iopwiki.com/wiki/Contender"
   },
@@ -10877,7 +10881,7 @@
    "craftTime": "4:10:00",
    "artist": "92M",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/t-5000.webp",
    "portraitSource": "T-5000_S.png",
    "source": "https://iopwiki.com/wiki/T-5000"
   },
@@ -10934,7 +10938,7 @@
    "craftTime": "6:25:00",
    "artist": "水熊",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ameli.webp",
    "portraitSource": "Ameli_S.png",
    "source": "https://iopwiki.com/wiki/Ameli"
   },
@@ -10991,7 +10995,7 @@
    "craftTime": null,
    "artist": "PHI",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/p226.webp",
    "portraitSource": "P226_S.png",
    "source": "https://iopwiki.com/wiki/P226"
   },
@@ -11048,7 +11052,7 @@
    "craftTime": null,
    "artist": "百足",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ak-5.webp",
    "portraitSource": "Ak_5_S.png",
    "source": "https://iopwiki.com/wiki/Ak%205"
   },
@@ -11105,7 +11109,7 @@
    "craftTime": "8:10:00",
    "artist": "NIN",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/s-a-t-8.webp",
    "portraitSource": "S.A.T.8_S.png",
    "source": "https://iopwiki.com/wiki/S.A.T.8"
   },
@@ -11162,7 +11166,7 @@
    "craftTime": "7:55:00",
    "artist": "麻将",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/usas-12.webp",
    "portraitSource": "USAS-12_S.png",
    "source": "https://iopwiki.com/wiki/USAS-12"
   },
@@ -11219,7 +11223,7 @@
    "craftTime": "7:15:00",
    "artist": "HIKARI",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ns2000.webp",
    "portraitSource": "NS2000_S.png",
    "source": "https://iopwiki.com/wiki/NS2000"
   },
@@ -11276,7 +11280,7 @@
    "craftTime": null,
    "artist": "猫头神",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m12.webp",
    "portraitSource": "M12_S.png",
    "source": "https://iopwiki.com/wiki/M12"
   },
@@ -11333,7 +11337,7 @@
    "craftTime": null,
    "artist": "音符",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/js05.webp",
    "portraitSource": "JS05_S.png",
    "source": "https://iopwiki.com/wiki/JS05"
   },
@@ -11390,7 +11394,7 @@
    "craftTime": null,
    "artist": "PHI",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/t65.webp",
    "portraitSource": "T65_S.png",
    "source": "https://iopwiki.com/wiki/T65"
   },
@@ -11447,7 +11451,7 @@
    "craftTime": "3:52:00",
    "artist": "Anmi",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/k2.webp",
    "portraitSource": "K2_S.png",
    "source": "https://iopwiki.com/wiki/K2"
   },
@@ -11504,7 +11508,7 @@
    "craftTime": null,
    "artist": "Rain Lan",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/hk23.webp",
    "portraitSource": "HK23_S.png",
    "source": "https://iopwiki.com/wiki/HK23"
   },
@@ -11577,7 +11581,7 @@
    "craftTime": "4:05:00",
    "artist": "nineo",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/zas-m21.webp",
    "portraitSource": "Zas_M21_S.png",
    "source": "https://iopwiki.com/wiki/Zas%20M21"
   },
@@ -11634,8 +11638,8 @@
    "craftTime": "4:38:00",
    "artist": "細重ソウジ",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/carcano-m1891.webp",
+   "portraitSource": "Carcano M1891 S.png",
    "source": "https://iopwiki.com/wiki/Carcano%20M1891"
   },
   {
@@ -11691,7 +11695,7 @@
    "craftTime": "4:42:00",
    "artist": "細重ソウジ",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/carcano-m91-38.webp",
    "portraitSource": "Carcano_M91∕38_S.png",
    "source": "https://iopwiki.com/wiki/Carcano%20M91%E2%88%9538"
   },
@@ -11764,8 +11768,8 @@
    "craftTime": "6:15:00",
    "artist": "兔爷",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/type-80.webp",
+   "portraitSource": "Type 80 S.png",
    "source": "https://iopwiki.com/wiki/Type%2080"
   },
   {
@@ -11827,7 +11831,7 @@
    "craftTime": null,
    "artist": "时辰",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/xm3.webp",
    "portraitSource": "XM3_S.png",
    "source": "https://iopwiki.com/wiki/XM3"
   },
@@ -11890,7 +11894,7 @@
    "craftTime": null,
    "artist": "荒境TS",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/gepard-m1.webp",
    "portraitSource": "Gepard_M1_S.png",
    "source": "https://iopwiki.com/wiki/Gepard%20M1"
   },
@@ -11947,7 +11951,7 @@
    "craftTime": null,
    "artist": "NIN",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/thunder.webp",
    "portraitSource": "Thunder_S.png",
    "source": "https://iopwiki.com/wiki/Thunder"
   },
@@ -12004,8 +12008,8 @@
    "craftTime": null,
    "artist": "HJL (Original Artist); 林檎爱す (Christmas Princess and Unsmiling Pet)",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/honey-badger.webp",
+   "portraitSource": "Honey Badger S.png",
    "source": "https://iopwiki.com/wiki/Honey%20Badger"
   },
   {
@@ -12061,7 +12065,7 @@
    "craftTime": null,
    "artist": "水乌龟",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ballista.webp",
    "portraitSource": "Ballista_S.png",
    "source": "https://iopwiki.com/wiki/Ballista"
   },
@@ -12124,7 +12128,7 @@
    "craftTime": "4:09:00",
    "artist": "多元菌",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/an-94.webp",
    "portraitSource": "AN-94_S.png",
    "source": "https://iopwiki.com/wiki/AN-94"
   },
@@ -12197,7 +12201,7 @@
    "craftTime": "4:12:00",
    "artist": "多元菌",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ak-12.webp",
    "portraitSource": "AK-12_S.png",
    "source": "https://iopwiki.com/wiki/AK-12"
   },
@@ -12254,7 +12258,7 @@
    "craftTime": null,
    "artist": "NoriZC",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/cz2000.webp",
    "portraitSource": "CZ2000_S.png",
    "source": "https://iopwiki.com/wiki/CZ2000"
   },
@@ -12311,7 +12315,7 @@
    "craftTime": null,
    "artist": "小吃 ; 多尔 (costume3)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/hk21.webp",
    "portraitSource": "HK21_S.png",
    "source": "https://iopwiki.com/wiki/HK21"
   },
@@ -12368,7 +12372,7 @@
    "craftTime": null,
    "artist": "Spirtie (Original Artist); 巫目目 (Apricot Fantasia)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ots-39.webp",
    "portraitSource": "OTs-39_S.png",
    "source": "https://iopwiki.com/wiki/OTs-39"
   },
@@ -12425,7 +12429,7 @@
    "craftTime": null,
    "artist": "小吃",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/cz52.webp",
    "portraitSource": "CZ52_S.png",
    "source": "https://iopwiki.com/wiki/CZ52"
   },
@@ -12482,7 +12486,7 @@
    "craftTime": null,
    "artist": "neco",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/srs.webp",
    "portraitSource": "SRS_S.png",
    "source": "https://iopwiki.com/wiki/SRS"
   },
@@ -12545,7 +12549,7 @@
    "craftTime": "0:53:00",
    "artist": "Lpip",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/k5.webp",
    "portraitSource": "K5_S.png",
    "source": "https://iopwiki.com/wiki/K5"
   },
@@ -12602,7 +12606,7 @@
    "craftTime": "2:28:00",
    "artist": "小吃",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/c-ms.webp",
    "portraitSource": "C-MS_S.png",
    "source": "https://iopwiki.com/wiki/C-MS"
   },
@@ -12659,7 +12663,7 @@
    "craftTime": "3:55:00",
    "artist": "小吃",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ads.webp",
    "portraitSource": "ADS_S.png",
    "source": "https://iopwiki.com/wiki/ADS"
   },
@@ -12716,7 +12720,7 @@
    "craftTime": "3:53:00",
    "artist": "RAN",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mdr.webp",
    "portraitSource": "MDR_S.png",
    "source": "https://iopwiki.com/wiki/MDR"
   },
@@ -12789,7 +12793,7 @@
    "craftTime": "3:25:00",
    "artist": "かれい",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/xm8.webp",
    "portraitSource": "XM8_S.png",
    "source": "https://iopwiki.com/wiki/XM8"
   },
@@ -12846,7 +12850,7 @@
    "craftTime": null,
    "artist": "KIncora",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/sm-1.webp",
    "portraitSource": "SM-1_S.png",
    "source": "https://iopwiki.com/wiki/SM-1"
   },
@@ -12903,7 +12907,7 @@
    "craftTime": null,
    "artist": "狂気の君",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/t77.webp",
    "portraitSource": "T77_S.png",
    "source": "https://iopwiki.com/wiki/T77"
   },
@@ -12966,7 +12970,7 @@
    "craftTime": null,
    "artist": "油库狸",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mp-443.webp",
    "portraitSource": "MP-443_S.png",
    "source": "https://iopwiki.com/wiki/MP-443"
   },
@@ -13039,7 +13043,7 @@
    "craftTime": null,
    "artist": "AC130",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/gsh-18.webp",
    "portraitSource": "GSh-18_S.png",
    "source": "https://iopwiki.com/wiki/GSh-18"
   },
@@ -13096,7 +13100,7 @@
    "craftTime": null,
    "artist": "洲川Terras",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/tac-50.webp",
    "portraitSource": "TAC-50_S.png",
    "source": "https://iopwiki.com/wiki/TAC-50"
   },
@@ -13153,7 +13157,7 @@
    "craftTime": null,
    "artist": "X布",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/model-l.webp",
    "portraitSource": "Model_L_S.png",
    "source": "https://iopwiki.com/wiki/Model%20L"
   },
@@ -13210,7 +13214,7 @@
    "craftTime": null,
    "artist": "音符",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/pm-06.webp",
    "portraitSource": "PM-06_S.png",
    "source": "https://iopwiki.com/wiki/PM-06"
   },
@@ -13267,8 +13271,8 @@
    "craftTime": null,
    "artist": "废人",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/cx4-storm.webp",
+   "portraitSource": "Cx4 Storm S.png",
    "source": "https://iopwiki.com/wiki/Cx4%20Storm"
   },
   {
@@ -13324,8 +13328,8 @@
    "craftTime": null,
    "artist": "黑猫桃园 (Original Artist); 豆芽 (Food Thief's Justice)",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/mk-12.webp",
+   "portraitSource": "Mk 12 S.png",
    "source": "https://iopwiki.com/wiki/Mk%2012"
   },
   {
@@ -13381,7 +13385,7 @@
    "craftTime": null,
    "artist": "エロ牛",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/a-91.webp",
    "portraitSource": "A-91_S.png",
    "source": "https://iopwiki.com/wiki/A-91"
   },
@@ -13454,8 +13458,8 @@
    "craftTime": "2:19:00",
    "artist": "かれい",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/type-100.webp",
+   "portraitSource": "Type 100 S.png",
    "source": "https://iopwiki.com/wiki/Type%20100"
   },
   {
@@ -13511,7 +13515,7 @@
    "craftTime": null,
    "artist": "水熊",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m870.webp",
    "portraitSource": "M870_S.png",
    "source": "https://iopwiki.com/wiki/M870"
   },
@@ -13574,7 +13578,7 @@
    "craftTime": null,
    "artist": "卑しい人间",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/obr.webp",
    "portraitSource": "OBR_S.png",
    "source": "https://iopwiki.com/wiki/OBR"
   },
@@ -13631,7 +13635,7 @@
    "craftTime": null,
    "artist": "Redjuice",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m82a1.webp",
    "portraitSource": "M82A1_S.png",
    "source": "https://iopwiki.com/wiki/M82A1"
   },
@@ -13688,7 +13692,7 @@
    "craftTime": null,
    "artist": "shin556",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mp-448.webp",
    "portraitSource": "MP-448_S.png",
    "source": "https://iopwiki.com/wiki/MP-448"
   },
@@ -13751,7 +13755,7 @@
    "craftTime": "1:04:00",
    "artist": "戏言咸咸",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/px4-storm.webp",
    "portraitSource": "Px4_Storm_S.png",
    "source": "https://iopwiki.com/wiki/Px4%20Storm"
   },
@@ -13808,7 +13812,7 @@
    "craftTime": "<!-- Crafting Time is 2:18:00 according to game files. -->",
    "artist": "防弹乳牛",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/js-9.webp",
    "portraitSource": "JS_9_S.png",
    "source": "https://iopwiki.com/wiki/JS%209"
   },
@@ -13865,7 +13869,7 @@
    "craftTime": "4:15:00",
    "artist": "ゆらん",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/spr-a3g.webp",
    "portraitSource": "SPR_A3G_S.png",
    "source": "https://iopwiki.com/wiki/SPR%20A3G"
   },
@@ -13922,7 +13926,7 @@
    "craftTime": "4:11:00",
    "artist": "反骨Max",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/k11.webp",
    "portraitSource": "K11_S.png",
    "source": "https://iopwiki.com/wiki/K11"
   },
@@ -13979,7 +13983,7 @@
    "craftTime": "3:25:00",
    "artist": "洲川Terras",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/sar-21.webp",
    "portraitSource": "SAR-21_S.png",
    "source": "https://iopwiki.com/wiki/SAR-21"
   },
@@ -14036,7 +14040,7 @@
    "craftTime": "6:28:00",
    "artist": "NIN",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/type-88.webp",
    "portraitSource": "Type_88_S.png",
    "source": "https://iopwiki.com/wiki/Type%2088"
   },
@@ -14093,7 +14097,7 @@
    "craftTime": null,
    "artist": "迷肘",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/type-03.webp",
    "portraitSource": "Type_03_S.png",
    "source": "https://iopwiki.com/wiki/Type%2003"
   },
@@ -14150,7 +14154,7 @@
    "craftTime": null,
    "artist": "Evan揚",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mk46.webp",
    "portraitSource": "Mk46_S.png",
    "source": "https://iopwiki.com/wiki/Mk46"
   },
@@ -14207,7 +14211,7 @@
    "craftTime": null,
    "artist": "XQ",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/rt-20.webp",
    "portraitSource": "RT-20_S.png",
    "source": "https://iopwiki.com/wiki/RT-20"
   },
@@ -14264,7 +14268,7 @@
    "craftTime": null,
    "artist": "音符 (Original Artist); 陆银 (Soaring Dash); 二花 (Waltz of Fantasy)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/p22.webp",
    "portraitSource": "P22_S.png",
    "source": "https://iopwiki.com/wiki/P22"
   },
@@ -14321,7 +14325,7 @@
    "craftTime": "4:06:00",
    "artist": "Parsley",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/howa-type-64.webp",
    "portraitSource": "Howa_Type_64_S.png",
    "source": "https://iopwiki.com/wiki/Howa%20Type%2064"
   },
@@ -14378,7 +14382,7 @@
    "craftTime": null,
    "artist": "十三天",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/tec-9.webp",
    "portraitSource": "TEC-9_S.png",
    "source": "https://iopwiki.com/wiki/TEC-9"
   },
@@ -14435,7 +14439,7 @@
    "craftTime": "2:29:00",
    "artist": "LM7",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/p90.webp",
    "portraitSource": "P90_S.png",
    "source": "https://iopwiki.com/wiki/P90"
   },
@@ -14492,7 +14496,7 @@
    "craftTime": "4:15:00",
    "artist": "AIKO",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/k31.webp",
    "portraitSource": "K31_S.png",
    "source": "https://iopwiki.com/wiki/K31"
   },
@@ -14549,7 +14553,7 @@
    "craftTime": "0:49:00",
    "artist": "十月十日奏",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/jericho.webp",
    "portraitSource": "Jericho_S.png",
    "source": "https://iopwiki.com/wiki/Jericho"
   },
@@ -14606,7 +14610,7 @@
    "craftTime": null,
    "artist": "かれい",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/type-62.webp",
    "portraitSource": "Type_62_S.png",
    "source": "https://iopwiki.com/wiki/Type%2062"
   },
@@ -14663,7 +14667,7 @@
    "craftTime": null,
    "artist": "水熊",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/hs2000.webp",
    "portraitSource": "HS2000_S.png",
    "source": "https://iopwiki.com/wiki/HS2000"
   },
@@ -14720,7 +14724,7 @@
    "craftTime": null,
    "artist": "十月十日奏 ; 多尔 (costume2)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/x95.webp",
    "portraitSource": "X95_S.png",
    "source": "https://iopwiki.com/wiki/X95"
   },
@@ -14793,7 +14797,7 @@
    "craftTime": null,
    "artist": "Pandea work",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ksvk.webp",
    "portraitSource": "KSVK_S.png",
    "source": "https://iopwiki.com/wiki/KSVK"
   },
@@ -14850,7 +14854,7 @@
    "craftTime": null,
    "artist": "STAR影法师",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/lewis.webp",
    "portraitSource": "Lewis_S.png",
    "source": "https://iopwiki.com/wiki/Lewis"
   },
@@ -14907,7 +14911,7 @@
    "craftTime": null,
    "artist": "DSマイル",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ukm-2000.webp",
    "portraitSource": "UKM-2000_S.png",
    "source": "https://iopwiki.com/wiki/UKM-2000"
   },
@@ -14964,7 +14968,7 @@
    "craftTime": null,
    "artist": "小叶有喜",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/steyr-scout.webp",
    "portraitSource": "Steyr_Scout_S.png",
    "source": "https://iopwiki.com/wiki/Steyr%20Scout"
   },
@@ -15027,7 +15031,7 @@
    "craftTime": null,
    "artist": "八才 (Original Artist); 星迴 (Tailfeather Maiden)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/falcon.webp",
    "portraitSource": "Falcon_S.png",
    "source": "https://iopwiki.com/wiki/Falcon"
   },
@@ -15084,7 +15088,7 @@
    "craftTime": "4:32:00",
    "artist": "DANGERDROP",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m200.webp",
    "portraitSource": "M200_S.png",
    "source": "https://iopwiki.com/wiki/M200"
   },
@@ -15141,7 +15145,7 @@
    "craftTime": null,
    "artist": "XIN",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/magal.webp",
    "portraitSource": "Magal_S.png",
    "source": "https://iopwiki.com/wiki/Magal"
   },
@@ -15198,7 +15202,7 @@
    "craftTime": null,
    "artist": "音符 (Original Artist); 八号地球 (Invincible Golden Tornado)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/pm-9.webp",
    "portraitSource": "PM-9_S.png",
    "source": "https://iopwiki.com/wiki/PM-9"
   },
@@ -15255,7 +15259,7 @@
    "craftTime": "1:15:00",
    "artist": "山药",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/pa-15.webp",
    "portraitSource": "PA-15_S.png",
    "source": "https://iopwiki.com/wiki/PA-15"
   },
@@ -15312,7 +15316,7 @@
    "craftTime": "4:48:00",
    "artist": "薯子Imoko",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/qbu-88.webp",
    "portraitSource": "QBU-88_S.png",
    "source": "https://iopwiki.com/wiki/QBU-88"
   },
@@ -15375,7 +15379,7 @@
    "craftTime": "3:35:00",
    "artist": "X布",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/em-2.webp",
    "portraitSource": "EM-2_S.png",
    "source": "https://iopwiki.com/wiki/EM-2"
   },
@@ -15432,7 +15436,7 @@
    "craftTime": "6:36:00",
    "artist": "暖森",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mg36.webp",
    "portraitSource": "MG36_S.png",
    "source": "https://iopwiki.com/wiki/MG36"
   },
@@ -15489,7 +15493,7 @@
    "craftTime": "6:25:00",
    "artist": "hanasa",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/chauchat.webp",
    "portraitSource": "Chauchat_S.png",
    "source": "https://iopwiki.com/wiki/Chauchat"
   },
@@ -15546,7 +15550,7 @@
    "craftTime": null,
    "artist": "FKEY",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/hk33.webp",
    "portraitSource": "HK33_S.png",
    "source": "https://iopwiki.com/wiki/HK33"
   },
@@ -15603,7 +15607,7 @@
    "craftTime": null,
    "artist": "ASK",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/r93.webp",
    "portraitSource": "R93_S.png",
    "source": "https://iopwiki.com/wiki/R93"
   },
@@ -15676,7 +15680,7 @@
    "craftTime": null,
    "artist": "狂気の君",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mp41.webp",
    "portraitSource": "MP41_S.png",
    "source": "https://iopwiki.com/wiki/MP41"
   },
@@ -15733,7 +15737,7 @@
    "craftTime": null,
    "artist": "sola7764",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/t-cms.webp",
    "portraitSource": "T-CMS_S.png",
    "source": "https://iopwiki.com/wiki/T-CMS"
   },
@@ -15790,7 +15794,7 @@
    "craftTime": "0:50:00",
    "artist": "litsvn",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/p30.webp",
    "portraitSource": "P30_S.png",
    "source": "https://iopwiki.com/wiki/P30"
   },
@@ -15847,8 +15851,8 @@
    "craftTime": "4:04:00",
    "artist": "藤ちょこ",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/type-4.webp",
+   "portraitSource": "Type 4 S.png",
    "source": "https://iopwiki.com/wiki/Type%204"
   },
   {
@@ -15904,7 +15908,7 @@
    "craftTime": null,
    "artist": "DDAL",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/k3.webp",
    "portraitSource": "K3_S.png",
    "source": "https://iopwiki.com/wiki/K3"
   },
@@ -15961,8 +15965,8 @@
    "craftTime": null,
    "artist": "Anmi",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/desert-eagle.webp",
+   "portraitSource": "Desert Eagle S.png",
    "source": "https://iopwiki.com/wiki/Desert%20Eagle"
   },
   {
@@ -16018,8 +16022,8 @@
    "craftTime": null,
    "artist": "咩爆",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/ssg-3000.webp",
+   "portraitSource": "SSG 3000 S.png",
    "source": "https://iopwiki.com/wiki/SSG%203000"
   },
   {
@@ -16075,7 +16079,7 @@
    "craftTime": null,
    "artist": "saitom",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/acr.webp",
    "portraitSource": "ACR_S.png",
    "source": "https://iopwiki.com/wiki/ACR"
   },
@@ -16132,8 +16136,8 @@
    "craftTime": null,
    "artist": "钟式机动红领巾",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/m1895-cb.webp",
+   "portraitSource": "M1895 CB S.png",
    "source": "https://iopwiki.com/wiki/M1895%20CB"
   },
   {
@@ -16189,7 +16193,7 @@
    "craftTime": null,
    "artist": "时辰 (Original Artist);</br>; umo (Captain Kord)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/kord.webp",
    "portraitSource": "Kord_S.png",
    "source": "https://iopwiki.com/wiki/Kord"
   },
@@ -16246,7 +16250,7 @@
    "craftTime": null,
    "artist": "原子Dan",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/vp70.webp",
    "portraitSource": "VP70_S.png",
    "source": "https://iopwiki.com/wiki/VP70"
   },
@@ -16303,7 +16307,7 @@
    "craftTime": null,
    "artist": "受兔",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/six12.webp",
    "portraitSource": "Six12_S.png",
    "source": "https://iopwiki.com/wiki/Six12"
   },
@@ -16360,7 +16364,7 @@
    "craftTime": null,
    "artist": "kieed",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/insas.webp",
    "portraitSource": "INSAS_S.png",
    "source": "https://iopwiki.com/wiki/INSAS"
   },
@@ -16417,7 +16421,7 @@
    "craftTime": null,
    "artist": "hanasa",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mat-49.webp",
    "portraitSource": "MAT-49_S.png",
    "source": "https://iopwiki.com/wiki/MAT-49"
   },
@@ -16474,7 +16478,7 @@
    "craftTime": "8:15:00",
    "artist": "废人",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/caws.webp",
    "portraitSource": "CAWS_S.png",
    "source": "https://iopwiki.com/wiki/CAWS"
   },
@@ -16547,7 +16551,7 @@
    "craftTime": "8:13:00",
    "artist": "Pandea work",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/dp-12.webp",
    "portraitSource": "DP-12_S.png",
    "source": "https://iopwiki.com/wiki/DP-12"
   },
@@ -16604,7 +16608,7 @@
    "craftTime": "7:45:00",
    "artist": "人造天使lili",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/liberator.webp",
    "portraitSource": "Liberator_S.png",
    "source": "https://iopwiki.com/wiki/Liberator"
   },
@@ -16661,8 +16665,8 @@
    "craftTime": null,
    "artist": "青空kamiya",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/zas-m76.webp",
+   "portraitSource": "Zas M76 S.png",
    "source": "https://iopwiki.com/wiki/Zas%20M76"
   },
   {
@@ -16718,7 +16722,7 @@
    "craftTime": "1:09:00",
    "artist": "NOCO",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/c-93.webp",
    "portraitSource": "C-93_S.png",
    "source": "https://iopwiki.com/wiki/C-93"
   },
@@ -16775,7 +16779,7 @@
    "craftTime": "2:20:00",
    "artist": "山药",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/kac-pdw.webp",
    "portraitSource": "KAC-PDW_S.png",
    "source": "https://iopwiki.com/wiki/KAC-PDW"
   },
@@ -16832,7 +16836,7 @@
    "craftTime": "3:56:00",
    "artist": "水熊",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/sig-556.webp",
    "portraitSource": "SIG-556_S.png",
    "source": "https://iopwiki.com/wiki/SIG-556"
   },
@@ -16905,7 +16909,7 @@
    "craftTime": "3:35:00",
    "artist": "K箱",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/cr-21.webp",
    "portraitSource": "CR-21_S.png",
    "source": "https://iopwiki.com/wiki/CR-21"
   },
@@ -16962,7 +16966,7 @@
    "craftTime": null,
    "artist": "音符 (Original Artist) ; 二花 (Waltz of the End)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/r5.webp",
    "portraitSource": "R5_S.png",
    "source": "https://iopwiki.com/wiki/R5"
   },
@@ -17019,7 +17023,7 @@
    "craftTime": "4:08:00",
    "artist": "Parsley",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/howa-type-89.webp",
    "portraitSource": "Howa_Type_89_S.png",
    "source": "https://iopwiki.com/wiki/Howa%20Type%2089"
   },
@@ -17076,7 +17080,7 @@
    "craftTime": null,
    "artist": "TAMAXI",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/43m.webp",
    "portraitSource": "43M_S.png",
    "source": "https://iopwiki.com/wiki/43M"
   },
@@ -17133,7 +17137,7 @@
    "craftTime": "6:16:00",
    "artist": "多元菌",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/rpk-16.webp",
    "portraitSource": "RPK-16_S.png",
    "source": "https://iopwiki.com/wiki/RPK-16"
   },
@@ -17196,7 +17200,7 @@
    "craftTime": "4:15:00",
    "artist": "多元菌; 二花 <ref>[https://www.weibo.com/5700155016/QkWum0m7v Weibo]</ref>",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ak-15.webp",
    "portraitSource": "AK-15_S.png",
    "source": "https://iopwiki.com/wiki/AK-15"
   },
@@ -17253,7 +17257,7 @@
    "craftTime": null,
    "artist": "Silverwing (Original Artist); Firewood (At Twilight)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/webley.webp",
    "portraitSource": "Webley_S.png",
    "source": "https://iopwiki.com/wiki/Webley"
   },
@@ -17310,7 +17314,7 @@
    "craftTime": null,
    "artist": "Luicent",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/cf05.webp",
    "portraitSource": "CF05_S.png",
    "source": "https://iopwiki.com/wiki/CF05"
   },
@@ -17367,7 +17371,7 @@
    "craftTime": null,
    "artist": "薯子Imoko",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/sl8.webp",
    "portraitSource": "SL8_S.png",
    "source": "https://iopwiki.com/wiki/SL8"
   },
@@ -17424,7 +17428,7 @@
    "craftTime": null,
    "artist": "红茶菌",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m82.webp",
    "portraitSource": "M82_S.png",
    "source": "https://iopwiki.com/wiki/M82"
   },
@@ -17481,7 +17485,7 @@
    "craftTime": null,
    "artist": "牙牙",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/vepr.webp",
    "portraitSource": "Vepr_S.png",
    "source": "https://iopwiki.com/wiki/Vepr"
   },
@@ -17538,7 +17542,7 @@
    "craftTime": null,
    "artist": "狂気の君",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/hsm10.webp",
    "portraitSource": "HSM10_S.png",
    "source": "https://iopwiki.com/wiki/HSM10"
   },
@@ -17595,7 +17599,7 @@
    "craftTime": null,
    "artist": "潮汐",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/car.webp",
    "portraitSource": "CAR_S.png",
    "source": "https://iopwiki.com/wiki/CAR"
   },
@@ -17652,7 +17656,7 @@
    "craftTime": null,
    "artist": "绘品",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mas-38.webp",
    "portraitSource": "MAS-38_S.png",
    "source": "https://iopwiki.com/wiki/MAS-38"
   },
@@ -17709,7 +17713,7 @@
    "craftTime": null,
    "artist": "小最奶糖",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/defender.webp",
    "portraitSource": "Defender_S.png",
    "source": "https://iopwiki.com/wiki/Defender"
   },
@@ -17766,7 +17770,7 @@
    "craftTime": "1:35:00",
    "artist": "れおえん",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/hp-35.webp",
    "portraitSource": "HP-35_S.png",
    "source": "https://iopwiki.com/wiki/HP-35"
   },
@@ -17823,7 +17827,7 @@
    "craftTime": "2:10:00",
    "artist": "染羽",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/saf.webp",
    "portraitSource": "SAF_S.png",
    "source": "https://iopwiki.com/wiki/SAF"
   },
@@ -17880,7 +17884,7 @@
    "craftTime": "4:25:00",
    "artist": "瑶柱菌",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/tabuk.webp",
    "portraitSource": "Tabuk_S.png",
    "source": "https://iopwiki.com/wiki/Tabuk"
   },
@@ -17937,7 +17941,7 @@
    "craftTime": "3:56:00",
    "artist": "neco",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ak-alfa.webp",
    "portraitSource": "AK-Alfa_S.png",
    "source": "https://iopwiki.com/wiki/AK-Alfa"
   },
@@ -17994,7 +17998,7 @@
    "craftTime": "6:26:00",
    "artist": "whoisshe",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/zb-26.webp",
    "portraitSource": "ZB-26_S.png",
    "source": "https://iopwiki.com/wiki/ZB-26"
   },
@@ -18051,7 +18055,7 @@
    "craftTime": null,
    "artist": "Pre",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/c14.webp",
    "portraitSource": "C14_S.png",
    "source": "https://iopwiki.com/wiki/C14"
   },
@@ -18108,7 +18112,7 @@
    "craftTime": null,
    "artist": "女子单打",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/wkp.webp",
    "portraitSource": "WKp_S.png",
    "source": "https://iopwiki.com/wiki/WKp"
   },
@@ -18181,8 +18185,8 @@
    "craftTime": "0:54:00",
    "artist": "鸣拉祖啦",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/rex-zero-1.webp",
+   "portraitSource": "Rex Zero 1 S.png",
    "source": "https://iopwiki.com/wiki/Rex%20Zero%201"
   },
   {
@@ -18238,7 +18242,7 @@
    "craftTime": null,
    "artist": "MTO慢",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/lusa.webp",
    "portraitSource": "Lusa_S.png",
    "source": "https://iopwiki.com/wiki/Lusa"
   },
@@ -18295,7 +18299,7 @@
    "craftTime": "4:43:00",
    "artist": "四骑",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/vsk-94.webp",
    "portraitSource": "VSK-94_S.png",
    "source": "https://iopwiki.com/wiki/VSK-94"
   },
@@ -18352,8 +18356,8 @@
    "craftTime": "4:08:00",
    "artist": "陆银",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/steyr-acr.webp",
+   "portraitSource": "Steyr ACR S.png",
    "source": "https://iopwiki.com/wiki/Steyr%20ACR"
   },
   {
@@ -18409,7 +18413,7 @@
    "craftTime": null,
    "artist": "咸兵",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/stg-940.webp",
    "portraitSource": "StG-940_S.png",
    "source": "https://iopwiki.com/wiki/StG-940"
   },
@@ -18466,8 +18470,8 @@
    "craftTime": null,
    "artist": "RIRE",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/aug-para.webp",
+   "portraitSource": "AUG Para S.png",
    "source": "https://iopwiki.com/wiki/AUG%20Para"
   },
   {
@@ -18523,8 +18527,8 @@
    "craftTime": null,
    "artist": "八号地球",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/general-liu.webp",
+   "portraitSource": "General Liu S.png",
    "source": "https://iopwiki.com/wiki/General%20Liu"
   },
   {
@@ -18580,7 +18584,7 @@
    "craftTime": null,
    "artist": "電報N",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mondragon.webp",
    "portraitSource": "Mondragon_S.png",
    "source": "https://iopwiki.com/wiki/Mondragon"
   },
@@ -18637,7 +18641,7 @@
    "craftTime": null,
    "artist": "八九香香鸡",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/vhs.webp",
    "portraitSource": "VHS_S.png",
    "source": "https://iopwiki.com/wiki/VHS"
   },
@@ -18694,7 +18698,7 @@
    "craftTime": null,
    "artist": "小枪",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/pm1910.webp",
    "portraitSource": "PM1910_S.png",
    "source": "https://iopwiki.com/wiki/PM1910"
   },
@@ -18751,8 +18755,8 @@
    "craftTime": null,
    "artist": "Yurika-R",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/gm6-lynx.webp",
+   "portraitSource": "GM6 Lynx S.png",
    "source": "https://iopwiki.com/wiki/GM6%20Lynx"
   },
   {
@@ -18808,7 +18812,7 @@
    "craftTime": null,
    "artist": "menji",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ts12.webp",
    "portraitSource": "TS12_S.png",
    "source": "https://iopwiki.com/wiki/TS12"
   },
@@ -18865,7 +18869,7 @@
    "craftTime": null,
    "artist": "_椿日_",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/qsb-91.webp",
    "portraitSource": "QSB-91_S.png",
    "source": "https://iopwiki.com/wiki/QSB-91"
   },
@@ -18922,8 +18926,8 @@
    "craftTime": "8:17:00",
    "artist": "AF_KURO ; yoyo (Macallan Intoxication)",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/ltlx-7000.webp",
+   "portraitSource": "LTLX 7000 S.png",
    "source": "https://iopwiki.com/wiki/LTLX%207000"
   },
   {
@@ -18979,8 +18983,8 @@
    "craftTime": "8:08:00",
    "artist": "鸦二",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/m6-asw.webp",
+   "portraitSource": "M6 ASW S.png",
    "source": "https://iopwiki.com/wiki/M6%20ASW"
   },
   {
@@ -19036,7 +19040,7 @@
    "craftTime": "7:11:00",
    "artist": "水刀巴",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/v-pm5.webp",
    "portraitSource": "V-PM5_S.png",
    "source": "https://iopwiki.com/wiki/V-PM5"
   },
@@ -19093,7 +19097,7 @@
    "craftTime": "7:56:00",
    "artist": "一书",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/hk512.webp",
    "portraitSource": "HK512_S.png",
    "source": "https://iopwiki.com/wiki/HK512"
   },
@@ -19150,7 +19154,7 @@
    "craftTime": null,
    "artist": "渣念",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/sub-2000.webp",
    "portraitSource": "SUB-2000_S.png",
    "source": "https://iopwiki.com/wiki/SUB-2000"
   },
@@ -19207,7 +19211,7 @@
    "craftTime": "2:16:00",
    "artist": "海凪コウ",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ar-57.webp",
    "portraitSource": "AR-57_S.png",
    "source": "https://iopwiki.com/wiki/AR-57"
   },
@@ -19264,7 +19268,7 @@
    "craftTime": "4:47:00",
    "artist": "Nagu",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/svch.webp",
    "portraitSource": "SVCh_S.png",
    "source": "https://iopwiki.com/wiki/SVCh"
   },
@@ -19321,7 +19325,7 @@
    "craftTime": "3:40:00",
    "artist": "宫崎soul",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/fx-05.webp",
    "portraitSource": "FX-05_S.png",
    "source": "https://iopwiki.com/wiki/FX-05"
   },
@@ -19378,7 +19382,7 @@
    "craftTime": null,
    "artist": "Wongpanda",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/kolibri.webp",
    "portraitSource": "Kolibri_S.png",
    "source": "https://iopwiki.com/wiki/Kolibri"
   },
@@ -19435,7 +19439,7 @@
    "craftTime": null,
    "artist": "熊碳",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/derringer.webp",
    "portraitSource": "Derringer_S.png",
    "source": "https://iopwiki.com/wiki/Derringer"
   },
@@ -19492,7 +19496,7 @@
    "craftTime": null,
    "artist": "Mxixi (Original Artist);</br>; 星迴 (Song From the High Tower)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/vp1915.webp",
    "portraitSource": "VP1915_S.png",
    "source": "https://iopwiki.com/wiki/VP1915"
   },
@@ -19549,8 +19553,8 @@
    "craftTime": null,
    "artist": "欧泡",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/savage-99.webp",
+   "portraitSource": "Savage 99 S.png",
    "source": "https://iopwiki.com/wiki/Savage%2099"
   },
   {
@@ -19606,7 +19610,7 @@
    "craftTime": null,
    "artist": "STAR影法师",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/fedorov.webp",
    "portraitSource": "Fedorov_S.png",
    "source": "https://iopwiki.com/wiki/Fedorov"
   },
@@ -19663,7 +19667,7 @@
    "craftTime": "2:10:00",
    "artist": "跟头",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ppd-40.webp",
    "portraitSource": "PPD-40_S.png",
    "source": "https://iopwiki.com/wiki/PPD-40"
   },
@@ -19720,8 +19724,8 @@
    "craftTime": "5:00:00",
    "artist": "Unagi",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/de-lisle.webp",
+   "portraitSource": "De Lisle S.png",
    "source": "https://iopwiki.com/wiki/De%20Lisle"
   },
   {
@@ -19777,8 +19781,8 @@
    "craftTime": "3:56:00",
    "artist": "二花",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/sig-mcx.webp",
+   "portraitSource": "SIG MCX S.png",
    "source": "https://iopwiki.com/wiki/SIG%20MCX"
   },
   {
@@ -19834,7 +19838,7 @@
    "craftTime": "6:16:00",
    "artist": "alchemaniac",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/rpk-203.webp",
    "portraitSource": "RPK-203_S.png",
    "source": "https://iopwiki.com/wiki/RPK-203"
   },
@@ -19891,7 +19895,7 @@
    "craftTime": null,
    "artist": "Goti (Original Artist);</br>; 星迴 (Sketch of a Christmas Apple)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/tkb-408.webp",
    "portraitSource": "TKB-408_S.png",
    "source": "https://iopwiki.com/wiki/TKB-408"
   },
@@ -19948,7 +19952,7 @@
    "craftTime": null,
    "artist": "柱柱",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/sp9.webp",
    "portraitSource": "SP9_S.png",
    "source": "https://iopwiki.com/wiki/SP9"
   },
@@ -20005,7 +20009,7 @@
    "craftTime": null,
    "artist": "aym",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/kh2002.webp",
    "portraitSource": "KH2002_S.png",
    "source": "https://iopwiki.com/wiki/KH2002"
   },
@@ -20062,7 +20066,7 @@
    "craftTime": null,
    "artist": "苏安Lily",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/apc556.webp",
    "portraitSource": "APC556_S.png",
    "source": "https://iopwiki.com/wiki/APC556"
   },
@@ -20119,8 +20123,8 @@
    "craftTime": null,
    "artist": "渣念",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/fara-83.webp",
+   "portraitSource": "FARA 83 S.png",
    "source": "https://iopwiki.com/wiki/FARA%2083"
   },
   {
@@ -20176,7 +20180,7 @@
    "craftTime": null,
    "artist": "DANGERDROP",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mg338.webp",
    "portraitSource": "MG338_S.png",
    "source": "https://iopwiki.com/wiki/MG338"
   },
@@ -20233,8 +20237,8 @@
    "craftTime": "00:48:00",
    "artist": "霜叶",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/cz-100.webp",
+   "portraitSource": "CZ 100 S.png",
    "source": "https://iopwiki.com/wiki/CZ%20100"
   },
   {
@@ -20290,7 +20294,7 @@
    "craftTime": "02:33:00",
    "artist": "Yannn",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/sr-2.webp",
    "portraitSource": "SR-2_S.png",
    "source": "https://iopwiki.com/wiki/SR-2"
   },
@@ -20347,7 +20351,7 @@
    "craftTime": "04:49:00",
    "artist": "小沢",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/hs-50.webp",
    "portraitSource": "HS.50_S.png",
    "source": "https://iopwiki.com/wiki/HS.50"
   },
@@ -20404,7 +20408,7 @@
    "craftTime": "03:45:00",
    "artist": "やこぶ",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ak-74m.webp",
    "portraitSource": "AK-74M_S.png",
    "source": "https://iopwiki.com/wiki/AK-74M"
   },
@@ -20461,7 +20465,7 @@
    "craftTime": "8:20:00",
    "artist": "八号地球",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/fo-12.webp",
    "portraitSource": "FO-12_S.png",
    "source": "https://iopwiki.com/wiki/FO-12"
   },
@@ -20518,7 +20522,7 @@
    "craftTime": "8:18:00",
    "artist": "-- (Original Artist);</br>; 多尔 (Starry Guide)",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m26-mass.webp",
    "portraitSource": "M26-MASS_S.png",
    "source": "https://iopwiki.com/wiki/M26-MASS"
   },
@@ -20575,7 +20579,7 @@
    "craftTime": "7:48:00",
    "artist": "AC130",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/supernova.webp",
    "portraitSource": "Supernova_S.png",
    "source": "https://iopwiki.com/wiki/Supernova"
   },
@@ -20632,7 +20636,7 @@
    "craftTime": "7:10:00",
    "artist": "油库狸",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mag-7.webp",
    "portraitSource": "MAG-7_S.png",
    "source": "https://iopwiki.com/wiki/MAG-7"
   },
@@ -20689,8 +20693,8 @@
    "craftTime": "00:58:00",
    "artist": "油库狸",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/zip-22.webp",
+   "portraitSource": "ZiP .22 S.png",
    "source": "https://iopwiki.com/wiki/ZiP%20.22"
   },
   {
@@ -20746,8 +20750,8 @@
    "craftTime": "02:12:00",
    "artist": "波波",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/vigneron-m2.webp",
+   "portraitSource": "Vigneron M2 S.png",
    "source": "https://iopwiki.com/wiki/Vigneron%20M2"
   },
   {
@@ -20803,7 +20807,7 @@
    "craftTime": "04:07:00",
    "artist": "トルQ",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/a-545.webp",
    "portraitSource": "A-545_S.png",
    "source": "https://iopwiki.com/wiki/A-545"
   },
@@ -20860,7 +20864,7 @@
    "craftTime": null,
    "artist": "柱柱",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/rhino.webp",
    "portraitSource": "Rhino_S.png",
    "source": "https://iopwiki.com/wiki/Rhino"
   },
@@ -20917,7 +20921,7 @@
    "craftTime": null,
    "artist": "Goti",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ppq.webp",
    "portraitSource": "PPQ_S.png",
    "source": "https://iopwiki.com/wiki/PPQ"
   },
@@ -20974,7 +20978,7 @@
    "craftTime": null,
    "artist": "脆皮炸虾球",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/sterling.webp",
    "portraitSource": "Sterling_S.png",
    "source": "https://iopwiki.com/wiki/Sterling"
   },
@@ -21031,7 +21035,7 @@
    "craftTime": null,
    "artist": "SWAV",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/tf-q.webp",
    "portraitSource": "TF-Q_S.png",
    "source": "https://iopwiki.com/wiki/TF-Q"
   },
@@ -21088,7 +21092,7 @@
    "craftTime": null,
    "artist": "薯子Imoko",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/qbz-191.webp",
    "portraitSource": "QBZ-191_S.png",
    "source": "https://iopwiki.com/wiki/QBZ-191"
   },
@@ -21145,7 +21149,7 @@
    "craftTime": null,
    "artist": "沈黙少女",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ls26.webp",
    "portraitSource": "LS26_S.png",
    "source": "https://iopwiki.com/wiki/LS26"
   },
@@ -21202,7 +21206,7 @@
    "craftTime": "02:20:00",
    "artist": "X布",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mpl.webp",
    "portraitSource": "MPL_S.png",
    "source": "https://iopwiki.com/wiki/MPL"
   },
@@ -21259,7 +21263,7 @@
    "craftTime": "02:20:00",
    "artist": "X布",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mpk.webp",
    "portraitSource": "MPK_S.png",
    "source": "https://iopwiki.com/wiki/MPK"
   },
@@ -21316,7 +21320,7 @@
    "craftTime": "04:12:00",
    "artist": "RIRE",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/scr.webp",
    "portraitSource": "SCR_S.png",
    "source": "https://iopwiki.com/wiki/SCR"
   },
@@ -21373,7 +21377,7 @@
    "craftTime": "8:40:00",
    "artist": "u介",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/spas-15.webp",
    "portraitSource": "SPAS-15_S.png",
    "source": "https://iopwiki.com/wiki/SPAS-15"
   },
@@ -21430,7 +21434,7 @@
    "craftTime": "8:30:00",
    "artist": "NAMYO",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mk3a1.webp",
    "portraitSource": "MK3A1_S.png",
    "source": "https://iopwiki.com/wiki/MK3A1"
   },
@@ -21487,7 +21491,7 @@
    "craftTime": "7:35:00",
    "artist": "原子Dan",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/uts-15.webp",
    "portraitSource": "UTS-15_S.png",
    "source": "https://iopwiki.com/wiki/UTS-15"
   },
@@ -21544,7 +21548,7 @@
    "craftTime": null,
    "artist": "whoisshe",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m327.webp",
    "portraitSource": "M327_S.png",
    "source": "https://iopwiki.com/wiki/M327"
   },
@@ -21601,7 +21605,7 @@
    "craftTime": null,
    "artist": "sum",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/p290.webp",
    "portraitSource": "P290_S.png",
    "source": "https://iopwiki.com/wiki/P290"
   },
@@ -21658,8 +21662,8 @@
    "craftTime": null,
    "artist": "--",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/saiga-308.webp",
+   "portraitSource": "Saiga 308 S.png",
    "source": "https://iopwiki.com/wiki/Saiga%20308"
   },
   {
@@ -21715,7 +21719,7 @@
    "craftTime": null,
    "artist": "K箱",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ar-18.webp",
    "portraitSource": "AR-18_S.png",
    "source": "https://iopwiki.com/wiki/AR-18"
   },
@@ -21772,7 +21776,7 @@
    "craftTime": null,
    "artist": "キキ",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/cmr-30.webp",
    "portraitSource": "CMR-30_S.png",
    "source": "https://iopwiki.com/wiki/CMR-30"
   },
@@ -21829,7 +21833,7 @@
    "craftTime": null,
    "artist": "Nunok",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m240l.webp",
    "portraitSource": "M240L_S.png",
    "source": "https://iopwiki.com/wiki/M240L"
   },
@@ -21886,8 +21890,8 @@
    "craftTime": "01:20:00",
    "artist": "一块二毛一斤",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/colt-walker.webp",
+   "portraitSource": "Colt Walker S.png",
    "source": "https://iopwiki.com/wiki/Colt%20Walker"
   },
   {
@@ -21943,7 +21947,7 @@
    "craftTime": "02:40:00",
    "artist": "脆皮炸虾球",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/erma.webp",
    "portraitSource": "Erma_S.png",
    "source": "https://iopwiki.com/wiki/Erma"
   },
@@ -22000,7 +22004,7 @@
    "craftTime": "04:30:00",
    "artist": "LIN+",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/scar-h.webp",
    "portraitSource": "SCAR-H_S.png",
    "source": "https://iopwiki.com/wiki/SCAR-H"
   },
@@ -22057,7 +22061,7 @@
    "craftTime": "04:30:00",
    "artist": "LIN+",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/scar-l.webp",
    "portraitSource": "SCAR-L_S.png",
    "source": "https://iopwiki.com/wiki/SCAR-L"
   },
@@ -22114,7 +22118,7 @@
    "craftTime": "00:46:00",
    "artist": "ニナハチ",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/p10c.webp",
    "portraitSource": "P10C_S.png",
    "source": "https://iopwiki.com/wiki/P10C"
   },
@@ -22171,7 +22175,7 @@
    "craftTime": "02:25:00",
    "artist": "虚",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/apc9k.webp",
    "portraitSource": "APC9K_S.png",
    "source": "https://iopwiki.com/wiki/APC9K"
   },
@@ -22228,7 +22232,7 @@
    "craftTime": "04:35:00",
    "artist": "ちょこ庵",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m110.webp",
    "portraitSource": "M110_S.png",
    "source": "https://iopwiki.com/wiki/M110"
   },
@@ -22285,7 +22289,7 @@
    "craftTime": "03:50:00",
    "artist": "redflowers",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/msbs.webp",
    "portraitSource": "MSBS_S.png",
    "source": "https://iopwiki.com/wiki/MSBS"
   },
@@ -22342,7 +22346,7 @@
    "craftTime": null,
    "artist": "大丈夫",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/vp9.webp",
    "portraitSource": "VP9_S.png",
    "source": "https://iopwiki.com/wiki/VP9"
   },
@@ -22399,7 +22403,7 @@
    "craftTime": null,
    "artist": "Rinotuna",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/jatimatic.webp",
    "portraitSource": "Jatimatic_S.png",
    "source": "https://iopwiki.com/wiki/Jatimatic"
   },
@@ -22456,7 +22460,7 @@
    "craftTime": null,
    "artist": "カワグチ",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/vrb.webp",
    "portraitSource": "VRB_S.png",
    "source": "https://iopwiki.com/wiki/VRB"
   },
@@ -22513,7 +22517,7 @@
    "craftTime": null,
    "artist": "瑶柱菌",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/lamg.webp",
    "portraitSource": "LAMG_S.png",
    "source": "https://iopwiki.com/wiki/LAMG"
   },
@@ -22570,7 +22574,7 @@
    "craftTime": null,
    "artist": "S.Joop",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/tps.webp",
    "portraitSource": "TPS_S.png",
    "source": "https://iopwiki.com/wiki/TPS"
   },
@@ -22627,7 +22631,7 @@
    "craftTime": "04:56:00",
    "artist": "陆银",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/qbu-191.webp",
    "portraitSource": "QBU-191_S.png",
    "source": "https://iopwiki.com/wiki/QBU-191"
   },
@@ -22684,8 +22688,8 @@
    "craftTime": "04:58:00",
    "artist": "鈴ノ",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/boys-at-rifle.webp",
+   "portraitSource": "Boys AT Rifle S.png",
    "source": "https://iopwiki.com/wiki/Boys%20AT%20Rifle"
   },
   {
@@ -22741,7 +22745,7 @@
    "craftTime": "04:33:00",
    "artist": "豆包",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/hk433.webp",
    "portraitSource": "HK433_S.png",
    "source": "https://iopwiki.com/wiki/HK433"
   },
@@ -22798,8 +22802,8 @@
    "craftTime": "02:26:00",
    "artist": "熊猫印象",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/type-82.webp",
+   "portraitSource": "Type 82 S.png",
    "source": "https://iopwiki.com/wiki/Type%2082"
   },
   {
@@ -22855,7 +22859,7 @@
    "craftTime": "02:05:00",
    "artist": "斎木こまり",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/owen.webp",
    "portraitSource": "Owen_S.png",
    "source": "https://iopwiki.com/wiki/Owen"
   },
@@ -22912,7 +22916,7 @@
    "craftTime": "04:25:00",
    "artist": "そおの",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/beowulf.webp",
    "portraitSource": "Beowulf_S.png",
    "source": "https://iopwiki.com/wiki/Beowulf"
   },
@@ -22969,7 +22973,7 @@
    "craftTime": "03:46:00",
    "artist": "RFF",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/cm901.webp",
    "portraitSource": "CM901_S.png",
    "source": "https://iopwiki.com/wiki/CM901"
   },
@@ -23026,7 +23030,7 @@
    "craftTime": "06:55:00",
    "artist": "Wongpanda",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/fm24.webp",
    "portraitSource": "FM24_S.png",
    "source": "https://iopwiki.com/wiki/FM24"
   },
@@ -23083,7 +23087,7 @@
    "craftTime": "06:15:00",
    "artist": "白崇宁",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mg15.webp",
    "portraitSource": "MG15_S.png",
    "source": "https://iopwiki.com/wiki/MG15"
   },
@@ -23140,7 +23144,7 @@
    "craftTime": "08:45:00",
    "artist": "NAMYO",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/stevens-m520.webp",
    "portraitSource": "Stevens_M520_S.png",
    "source": "https://iopwiki.com/wiki/Stevens%20M520"
   },
@@ -23197,7 +23201,7 @@
    "craftTime": "08:46:00",
    "artist": "小枪",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/stevens-m620.webp",
    "portraitSource": "Stevens_M620_S.png",
    "source": "https://iopwiki.com/wiki/Stevens%20M620"
   },
@@ -23254,7 +23258,7 @@
    "craftTime": null,
    "artist": "薯子Imoko",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/p2000.webp",
    "portraitSource": "P2000_S.png",
    "source": "https://iopwiki.com/wiki/P2000"
   },
@@ -23311,8 +23315,8 @@
    "craftTime": "01:11:00",
    "artist": "轟将",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": "Colt_M1851N_costume1.png",
+   "portrait": "/portraits/colt-m1851n.webp",
+   "portraitSource": "Colt M1851N S.png",
    "source": "https://iopwiki.com/wiki/Colt%20M1851N"
   },
   {
@@ -23368,7 +23372,7 @@
    "craftTime": "02:29:00",
    "artist": "二花",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/p50.webp",
    "portraitSource": "P50_S.png",
    "source": "https://iopwiki.com/wiki/P50"
   },
@@ -23425,7 +23429,7 @@
    "craftTime": "04:31:00",
    "artist": "STAR影法师",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/martini-henry.webp",
    "portraitSource": "Martini-Henry_S.png",
    "source": "https://iopwiki.com/wiki/Martini-Henry"
   },
@@ -23482,8 +23486,8 @@
    "craftTime": "4:33:00",
    "artist": "浪人印象",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/sig-cross.webp",
+   "portraitSource": "SIG CROSS S.png",
    "source": "https://iopwiki.com/wiki/SIG%20CROSS"
   },
   {
@@ -23539,7 +23543,7 @@
    "craftTime": "4:18:00",
    "artist": "RIRE",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mk-18.webp",
    "portraitSource": "Mk.18_S.png",
    "source": "https://iopwiki.com/wiki/Mk.18"
   },
@@ -23596,8 +23600,8 @@
    "craftTime": "3:49:00",
    "artist": "YoYo",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/sig-m400.webp",
+   "portraitSource": "SIG M400 S.png",
    "source": "https://iopwiki.com/wiki/SIG%20M400"
   },
   {
@@ -23653,7 +23657,7 @@
    "craftTime": "6:56:00",
    "artist": "二色こぺ",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/xm556.webp",
    "portraitSource": "XM556_S.png",
    "source": "https://iopwiki.com/wiki/XM556"
   },
@@ -23710,7 +23714,7 @@
    "craftTime": null,
    "artist": "Romana",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/hti.webp",
    "portraitSource": "HTI_S.png",
    "source": "https://iopwiki.com/wiki/HTI"
   },
@@ -23767,8 +23771,8 @@
    "craftTime": "00:49:00",
    "artist": "彐剂",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/maxim-9.webp",
+   "portraitSource": "Maxim 9 S.png",
    "source": "https://iopwiki.com/wiki/Maxim%209"
   },
   {
@@ -23824,8 +23828,8 @@
    "craftTime": "04:44:00",
    "artist": "--",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/hecate-ii.webp",
+   "portraitSource": "Hecate II S.png",
    "source": "https://iopwiki.com/wiki/Hecate%20II"
   },
   {
@@ -23881,7 +23885,7 @@
    "craftTime": "04:14:00",
    "artist": "暖森",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/mini-14.webp",
    "portraitSource": "Mini-14_S.png",
    "source": "https://iopwiki.com/wiki/Mini-14"
   },
@@ -23938,7 +23942,7 @@
    "craftTime": "04:02:00",
    "artist": "kan",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ia2.webp",
    "portraitSource": "IA2_S.png",
    "source": "https://iopwiki.com/wiki/IA2"
   },
@@ -23995,7 +23999,7 @@
    "craftTime": "03:28:00",
    "artist": "星迴",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/xcr.webp",
    "portraitSource": "XCR_S.png",
    "source": "https://iopwiki.com/wiki/XCR"
   },
@@ -24052,8 +24056,8 @@
    "craftTime": "01:06:00",
    "artist": "u介",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/unica-6.webp",
+   "portraitSource": "Unica 6 S.png",
    "source": "https://iopwiki.com/wiki/Unica%206"
   },
   {
@@ -24109,7 +24113,7 @@
    "craftTime": "00:59:00",
    "artist": "玛雅G",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m-p9.webp",
    "portraitSource": "M&P9_S.png",
    "source": "https://iopwiki.com/wiki/M%26P9"
   },
@@ -24166,7 +24170,7 @@
    "craftTime": "02:13:00",
    "artist": "SoyooNG",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/wz-63.webp",
    "portraitSource": "wz.63_S.png",
    "source": "https://iopwiki.com/wiki/wz.63"
   },
@@ -24223,8 +24227,8 @@
    "craftTime": "04:01:00",
    "artist": "四々九",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/ssg-m1.webp",
+   "portraitSource": "SSG M1 S.png",
    "source": "https://iopwiki.com/wiki/SSG%20M1"
   },
   {
@@ -24280,7 +24284,7 @@
    "craftTime": "04:28:00",
    "artist": "meru",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ef88.webp",
    "portraitSource": "EF88_S.png",
    "source": "https://iopwiki.com/wiki/EF88"
   },
@@ -24337,8 +24341,8 @@
    "craftTime": null,
    "artist": "--",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/chiappa-triple-crown.webp",
+   "portraitSource": "Chiappa Triple Crown S.png",
    "source": "https://iopwiki.com/wiki/Chiappa%20Triple%20Crown"
   },
   {
@@ -24394,7 +24398,7 @@
    "craftTime": "01:33:00",
    "artist": "人力",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/93r.webp",
    "portraitSource": "93R_S.png",
    "source": "https://iopwiki.com/wiki/93R"
   },
@@ -24451,8 +24455,8 @@
    "craftTime": "00:54:00",
    "artist": "D点",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/rex-alpha.webp",
+   "portraitSource": "Rex Alpha S.png",
    "source": "https://iopwiki.com/wiki/Rex%20Alpha"
   },
   {
@@ -24508,8 +24512,8 @@
    "craftTime": "00:59:00",
    "artist": "Ramuri",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/hi-point-c9.webp",
+   "portraitSource": "Hi-Point C9 S.png",
    "source": "https://iopwiki.com/wiki/Hi-Point%20C9"
   },
   {
@@ -24565,8 +24569,8 @@
    "craftTime": "02:14:00",
    "artist": "fame",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/mx4-storm.webp",
+   "portraitSource": "Mx4 Storm S.png",
    "source": "https://iopwiki.com/wiki/Mx4%20Storm"
   },
   {
@@ -24622,7 +24626,7 @@
    "craftTime": "04:30:00",
    "artist": "薫子",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/lr-300.webp",
    "portraitSource": "LR-300_S.png",
    "source": "https://iopwiki.com/wiki/LR-300"
   },
@@ -24679,7 +24683,7 @@
    "craftTime": null,
    "artist": "水熊",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/m887.webp",
    "portraitSource": "M887_S.png",
    "source": "https://iopwiki.com/wiki/M887"
   },
@@ -24736,8 +24740,8 @@
    "craftTime": null,
    "artist": "--",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/type-53.webp",
+   "portraitSource": "Type 53 S.png",
    "source": "https://iopwiki.com/wiki/Type%2053"
   },
   {
@@ -24793,7 +24797,7 @@
    "craftTime": null,
    "artist": "水熊",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/noel.webp",
    "portraitSource": "Noel_S.png",
    "source": "https://iopwiki.com/wiki/Noel"
   },
@@ -24850,7 +24854,7 @@
    "craftTime": null,
    "artist": "ZAGALA",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/elphelt.webp",
    "portraitSource": "Elphelt_S.png",
    "source": "https://iopwiki.com/wiki/Elphelt"
   },
@@ -24907,7 +24911,7 @@
    "craftTime": null,
    "artist": "水乌龟",
    "releasedOnEN": false,
-   "portrait": null,
+   "portrait": "/portraits/kiana.webp",
    "portraitSource": "Kiana_S.png",
    "source": "https://iopwiki.com/wiki/Kiana"
   },
@@ -24964,7 +24968,7 @@
    "craftTime": null,
    "artist": "NIN",
    "releasedOnEN": false,
-   "portrait": null,
+   "portrait": "/portraits/raiden-mei.webp",
    "portraitSource": "Raiden_Mei_S.png",
    "source": "https://iopwiki.com/wiki/Raiden%20Mei"
   },
@@ -25021,7 +25025,7 @@
    "craftTime": null,
    "artist": "水熊",
    "releasedOnEN": false,
-   "portrait": null,
+   "portrait": "/portraits/bronya.webp",
    "portraitSource": "Bronya_S.png",
    "source": "https://iopwiki.com/wiki/Bronya"
   },
@@ -25078,7 +25082,7 @@
    "craftTime": null,
    "artist": "咩爆",
    "releasedOnEN": false,
-   "portrait": null,
+   "portrait": "/portraits/theresa.webp",
    "portraitSource": "Theresa_S.png",
    "source": "https://iopwiki.com/wiki/Theresa"
   },
@@ -25135,7 +25139,7 @@
    "craftTime": null,
    "artist": "DOGALA",
    "releasedOnEN": false,
-   "portrait": null,
+   "portrait": "/portraits/murata-himeko.webp",
    "portraitSource": "Murata_Himeko_S.png",
    "source": "https://iopwiki.com/wiki/Murata%20Himeko"
   },
@@ -25192,7 +25196,7 @@
    "craftTime": null,
    "artist": "DOGALA",
    "releasedOnEN": false,
-   "portrait": null,
+   "portrait": "/portraits/seele.webp",
    "portraitSource": "Seele_S.png",
    "source": "https://iopwiki.com/wiki/Seele"
   },
@@ -25249,7 +25253,7 @@
    "craftTime": null,
    "artist": "水熊",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/clear.webp",
    "portraitSource": "Clear_S.png",
    "source": "https://iopwiki.com/wiki/Clear"
   },
@@ -25306,7 +25310,7 @@
    "craftTime": null,
    "artist": "水熊",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/fail.webp",
    "portraitSource": "Fail_S.png",
    "source": "https://iopwiki.com/wiki/Fail"
   },
@@ -25363,7 +25367,7 @@
    "craftTime": null,
    "artist": "小吃",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/jill.webp",
    "portraitSource": "Jill_S.png",
    "source": "https://iopwiki.com/wiki/Jill"
   },
@@ -25420,7 +25424,7 @@
    "craftTime": null,
    "artist": "NIN",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/sei.webp",
    "portraitSource": "Sei.png",
    "source": "https://iopwiki.com/wiki/Sei"
   },
@@ -25477,7 +25481,7 @@
    "craftTime": null,
    "artist": "废人",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/dorothy.webp",
    "portraitSource": "Dorothy.png",
    "source": "https://iopwiki.com/wiki/Dorothy"
   },
@@ -25534,7 +25538,7 @@
    "craftTime": null,
    "artist": "暖森",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/stella.webp",
    "portraitSource": "Stella.png",
    "source": "https://iopwiki.com/wiki/Stella"
   },
@@ -25591,7 +25595,7 @@
    "craftTime": null,
    "artist": "洲川Terras",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/alma.webp",
    "portraitSource": "Alma.png",
    "source": "https://iopwiki.com/wiki/Alma"
   },
@@ -25648,7 +25652,7 @@
    "craftTime": null,
    "artist": "DOGALA",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/dana.webp",
    "portraitSource": "Dana_S.png",
    "source": "https://iopwiki.com/wiki/Dana"
   },
@@ -25705,7 +25709,7 @@
    "craftTime": null,
    "artist": "多元菌",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/henrietta.webp",
    "portraitSource": "Henrietta_S.png",
    "source": "https://iopwiki.com/wiki/Henrietta"
   },
@@ -25762,7 +25766,7 @@
    "craftTime": null,
    "artist": "薯子Imoko",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/rico.webp",
    "portraitSource": "Rico_S.png",
    "source": "https://iopwiki.com/wiki/Rico"
   },
@@ -25819,7 +25823,7 @@
    "craftTime": null,
    "artist": "多元菌",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/triela.webp",
    "portraitSource": "Triela_S.png",
    "source": "https://iopwiki.com/wiki/Triela"
   },
@@ -25876,7 +25880,7 @@
    "craftTime": null,
    "artist": "RIRE",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/claes.webp",
    "portraitSource": "Claes_S.png",
    "source": "https://iopwiki.com/wiki/Claes"
   },
@@ -25933,7 +25937,7 @@
    "craftTime": null,
    "artist": "陆银",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/angelica.webp",
    "portraitSource": "Angelica_S.png",
    "source": "https://iopwiki.com/wiki/Angelica"
   },
@@ -25990,8 +25994,8 @@
    "craftTime": null,
    "artist": "RIRE",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/agent-vector.webp",
+   "portraitSource": "Agent Vector S.png",
    "source": "https://iopwiki.com/wiki/Agent%20Vector"
   },
   {
@@ -26047,8 +26051,8 @@
    "craftTime": null,
    "artist": "NIXOO",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/agent-416.webp",
+   "portraitSource": "Agent 416 S.png",
    "source": "https://iopwiki.com/wiki/Agent%20416"
   },
   {
@@ -26104,7 +26108,7 @@
    "craftTime": null,
    "artist": "小枪",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/jashin-chan.webp",
    "portraitSource": "Jashin-chan_S.png",
    "source": "https://iopwiki.com/wiki/Jashin-chan"
   },
@@ -26161,7 +26165,7 @@
    "craftTime": null,
    "artist": "二花",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/pekora.webp",
    "portraitSource": "Pekora_S.png",
    "source": "https://iopwiki.com/wiki/Pekora"
   },
@@ -26218,7 +26222,7 @@
    "craftTime": null,
    "artist": "RIRE",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/medusa.webp",
    "portraitSource": "Medusa_S.png",
    "source": "https://iopwiki.com/wiki/Medusa"
   },
@@ -26275,7 +26279,7 @@
    "craftTime": null,
    "artist": "陆银",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/yurine.webp",
    "portraitSource": "Yurine_S.png",
    "source": "https://iopwiki.com/wiki/Yurine"
   },
@@ -26332,7 +26336,7 @@
    "craftTime": null,
    "artist": "薯子Imoko",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/minos.webp",
    "portraitSource": "Minos_S.png",
    "source": "https://iopwiki.com/wiki/Minos"
   },
@@ -26389,7 +26393,7 @@
    "craftTime": null,
    "artist": "薯子Imoko",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/tae.webp",
    "portraitSource": "Tae_S.png",
    "source": "https://iopwiki.com/wiki/Tae"
   },
@@ -26446,7 +26450,7 @@
    "craftTime": null,
    "artist": "脆皮炸虾球",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/lily.webp",
    "portraitSource": "Lily_S.png",
    "source": "https://iopwiki.com/wiki/Lily"
   },
@@ -26503,7 +26507,7 @@
    "craftTime": null,
    "artist": "--",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/sakura.webp",
    "portraitSource": "Sakura_S.png",
    "source": "https://iopwiki.com/wiki/Sakura"
   },
@@ -26560,7 +26564,7 @@
    "craftTime": null,
    "artist": "K箱",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/ai.webp",
    "portraitSource": "Ai_S.png",
    "source": "https://iopwiki.com/wiki/Ai"
   },
@@ -26617,7 +26621,7 @@
    "craftTime": null,
    "artist": "S.Joop",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/junko.webp",
    "portraitSource": "Junko_S.png",
    "source": "https://iopwiki.com/wiki/Junko"
   },
@@ -26674,7 +26678,7 @@
    "craftTime": null,
    "artist": "八号地球",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/yugiri.webp",
    "portraitSource": "Yugiri_S.png",
    "source": "https://iopwiki.com/wiki/Yugiri"
   },
@@ -26731,7 +26735,7 @@
    "craftTime": null,
    "artist": "二花",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/saki.webp",
    "portraitSource": "Saki_S.png",
    "source": "https://iopwiki.com/wiki/Saki"
   },
@@ -26788,8 +26792,8 @@
    "craftTime": null,
    "artist": "XQ",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/motoko-kusanagi.webp",
+   "portraitSource": "Motoko Kusanagi S.png",
    "source": "https://iopwiki.com/wiki/Motoko%20Kusanagi"
   },
   {
@@ -26845,8 +26849,8 @@
    "craftTime": null,
    "artist": "二花",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/purin-esaki.webp",
+   "portraitSource": "Purin Esaki S.png",
    "source": "https://iopwiki.com/wiki/Purin%20Esaki"
   },
   {
@@ -26902,8 +26906,8 @@
    "craftTime": null,
    "artist": "陆银",
    "releasedOnEN": true,
-   "portrait": null,
-   "portraitSource": null,
+   "portrait": "/portraits/suzuka-mizukane.webp",
+   "portraitSource": "Suzuka Mizukane S.png",
    "source": "https://iopwiki.com/wiki/Suzuka%20Mizukane"
   },
   {
@@ -26959,7 +26963,7 @@
    "craftTime": null,
    "artist": "脆片",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/evita.webp",
    "portraitSource": "Evita_S.png",
    "source": "https://iopwiki.com/wiki/Evita"
   },
@@ -27016,7 +27020,7 @@
    "craftTime": null,
    "artist": "二花",
    "releasedOnEN": true,
-   "portrait": null,
+   "portrait": "/portraits/hecate.webp",
    "portraitSource": "Hecate_S.png",
    "source": "https://iopwiki.com/wiki/Hecate"
   },
@@ -27073,7 +27077,7 @@
    "craftTime": null,
    "artist": "<!--ROD-->",
    "releasedOnEN": false,
-   "portrait": null,
+   "portrait": "/portraits/k7.webp",
    "portraitSource": "K7.png",
    "source": "https://iopwiki.com/wiki/K7"
   },
@@ -27130,7 +27134,7 @@
    "craftTime": null,
    "artist": null,
    "releasedOnEN": false,
-   "portrait": null,
+   "portrait": "/portraits/kgp-9.webp",
    "portraitSource": "KGP-9.png",
    "source": "https://iopwiki.com/wiki/KGP-9"
   }

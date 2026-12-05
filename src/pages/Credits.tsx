@@ -94,8 +94,16 @@ export function Credits() {
 
       <h2>Artwork</h2>
       <p>
-        No character artwork is hosted on this site in v1. Doll records carry a reserved portrait
-        field that is currently empty.
+        Doll thumbnails are self-hosted 100px WebP renders of the portraits used by each doll&apos;s
+        IOP Wiki page, downloaded once by{" "}
+        <span className="mono">scripts/fetch-portraits.mjs</span> and committed to this repository.
+        They are not hotlinked: a third-party image host can reorganise and break a site silently.
+        {dollMeta.portraits ? ` ${dollMeta.portraits.count} of ${dollMeta.totalDolls} dolls have one.` : ""}
+      </p>
+      <p>
+        The artwork itself is the property of its respective rights holders and is reproduced here
+        under the same non-commercial, attributed terms as the rest of the wiki content. If you
+        represent a rights holder and want an image removed, see the contact route below.
       </p>
 
       <h2>Disclaimers</h2>

@@ -11,6 +11,7 @@ node_modules/
 .shots/
 .snapshots/
 preview.html
+HANDOFF.md
 
 # editor / OS
 .DS_Store

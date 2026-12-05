@@ -30,30 +30,37 @@ npm run preview      # serve dist/ on :4173
 
 ## Deploying
 
-This deploys as a **Cloudflare Worker with static assets**, not as Cloudflare Pages. The build and
-the deploy are separate steps, and the deploy needs `wrangler.toml` to say where the files are:
+This deploys to **Vercel** as a static site. Live at <https://frontline-reference.vercel.app>.
 
 ```bash
-npm run build        # produces dist/
-npx wrangler deploy  # uploads dist/ per [assets] in wrangler.toml
+npm run build        # type-check + sitemap + production build into dist/
+npx vercel deploy --prod
 ```
 
-`wrangler.toml` must contain:
+Vercel's project settings must match this repo, because the defaults do not:
 
-```toml
-[assets]
-directory = "./dist"
-not_found_handling = "single-page-application"
+| Setting | Value |
+|---|---|
+| Framework preset | Vite |
+| Build command | `npm run build` |
+| Output directory | `dist` |
+
+Those settings live in the Vercel dashboard, not in the repo; `vercel.json` only carries what the
+dashboard cannot express.
+
+`vercel.json` holds exactly one rule — the SPA fallback:
+
+```json
+{ "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }] }
 ```
 
-Without the `[assets]` block, `wrangler deploy` fails with *"Missing entry-point to Worker script or
-to assets directory"* — **after the build has already succeeded**, so the log looks like a build
-problem when it is not. Pages is a different product: it reads the output directory from the
-dashboard and does not use this file the same way.
+Without it every route except `/` returns Vercel's own `404 NOT_FOUND`, because there is no file at
+`dist/dolls/kar98k`; the router only ever runs client-side. Real files in `dist/` (assets, favicon,
+`robots.txt`, `sitemap.xml`) still win over the rewrite, so the fallback cannot swallow them.
 
-There is no `main` entry and no server code; the site is a static bundle. SPA fallback is declared
-once, in `wrangler.toml`. Do not also add a blanket `/* /index.html 200` to `_redirects` — two
-declarations of the same rule is how they drift apart.
+Do not also add a `_redirects` file: two declarations of the same rule is how they drift apart.
+
+There is no server code and no `main` entry — the site is a pure static bundle.
 
 ## Checks
 
@@ -123,6 +130,26 @@ The verifier is deliberately a **separate parser** reading rendered HTML, so a p
 verify itself. It has already caught three real ones — a truncated field boundary, artist templates
 being dropped, and `N/A` stats parsing as zero.
 
+### Portraits — `public/portraits/*.webp`
+
+```bash
+npm run data:portraits           # IOP Wiki -> public/portraits/, fills `portrait` in dolls.json
+```
+
+One 100px thumbnail per doll, self-hosted (SPEC §6 forbids hotlinking). The wiki serves PNG at
+~28 KB; re-encoded to WebP it is ~4 KB, so the whole set is about 2 MB instead of 13 MB — the
+difference between a usable doll table and a 13 MB page.
+
+The file each portrait comes from is the wiki's own naming rule, `<Page title> S.png`, which the
+doll extractor already records as `portraitSource`. Dolls whose gallery block is shaped differently
+have no recorded file, so the script resolves those through `prop=images`, following `imcontinue` —
+that property caps at 50 files per page, and a page with many costumes silently hides its portrait
+past that cap.
+
+The script is idempotent: existing `.webp` files are skipped unless `--force` is passed. The Pillow
+re-encode step runs as one Python subprocess over a staging directory, so it needs an interpreter
+with Pillow; point `DSH_PYTHON` at one if `python` on PATH lacks it.
+
 ### Skills — `src/data/skills.json`
 
 ```bash
@@ -151,14 +178,16 @@ scripts/
   build-maps.py          xlsx -> maps.json
   fetch-dolls.mjs        IOP Wiki -> dolls.json
   fetch-skills.mjs       IOP Wiki subpages -> skills.json
-  build-sitemap.mjs      data -> sitemap.xml
+  fetch-portraits.mjs    IOP Wiki thumbnails -> public/portraits/
+  build-sitemap.mjs      data -> sitemap.xml + robots.txt
+  site-url.mjs           the canonical deployed host, in one place
   verify-formulas.ts     engine vs. spreadsheet (4,004 comparisons)
   verify-dolls.mjs       dataset vs. rendered wiki pages
   verify-skills.mjs      dataset vs. all 623 wiki skill pages
   check-echelon.ts       tile geometry and aura parsing (70 assertions)
   check-presets.ts       every shipped formation actually buffs someone
   check-skills.ts        skill rendering at all 10 levels
-  render-check.mjs       SSR every route, assert data is present
+  render-check.mjs       SSR every route, assert data is present, check sitemap host
   render-entry.tsx       SSR entry used by render-check
   snapshot.mjs           write standalone HTML previews to .snapshots/
 src/
@@ -168,7 +197,7 @@ src/
   lib/dolls.ts           doll and skill types
   lib/data.ts            static data access, merges skills into dolls
   pages/                 one file per route
-  components/            TileGrid, SkillPanel, DataStamp
+  components/            TileGrid, SkillPanel, DataStamp, Portrait
   data/                  generated JSON (CC BY-SA 3.0) — see LICENSE-DATA.md
 ```
 
@@ -190,5 +219,5 @@ Data is edited as JSON and committed; there is no admin UI and no database (see 
 - **Guide prose** — original to this site.
 
 Girls' Frontline is the property of Sunborn Network Technology / MICA Team. This site is an
-unofficial, non-commercial fan reference and is not affiliated with them. No character artwork is
-hosted here.
+unofficial, non-commercial fan reference and is not affiliated with them. Doll thumbnails are
+self-hosted and attributed on the Credits page.

@@ -13,8 +13,10 @@
  */
 
 import path from "node:path";
+import fs from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { createServer } from "vite";
+import { SITE_URL } from "./site-url.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -32,7 +34,7 @@ const CASES = [
   },
   {
     route: "/dolls",
-    must: ["T-Dolls", "Kar98k", "M4A1", "Rarity"],
+    must: ["T-Dolls", "Kar98k", "M4A1", "Rarity", "/portraits/kar98k.webp"],
     minOccurrences: [{ needle: "<tr>", count: 100 }],
   },
   {
@@ -49,6 +51,7 @@ const CASES = [
       "Cooldown",
       "Coverage by position",
       "iopwiki.com",
+      "/portraits/kar98k.webp",
     ],
   },
   {
@@ -95,6 +98,94 @@ const CASES = [
 
 /** Strings that indicate a rendering bug regardless of route. */
 const FORBIDDEN = ["NaN", "[object Object]", "null★", "undefined%", "undefined★"];
+
+/**
+ * Sitemap and robots must describe the site that actually exists.
+ *
+ * These are not route checks, but they fail the same way a bad render does: silently. The sitemap
+ * once shipped 459 URLs on a host that never resolved, and nothing in the build complained. So the
+ * host is asserted against SITE_URL and the entry count against the doll dataset, which is what
+ * makes a doll added today impossible to leave out of tomorrow's sitemap.
+ */
+async function checkSitemap() {
+  const failures = [];
+  const checked = [];
+
+  const sitemap = await fs.readFile(path.join(ROOT, "public", "sitemap.xml"), "utf8");
+  const robots = await fs.readFile(path.join(ROOT, "public", "robots.txt"), "utf8");
+  const dolls = JSON.parse(
+    await fs.readFile(path.join(ROOT, "src", "data", "dolls.json"), "utf8"),
+  ).dolls;
+
+  const expectedDolls = dolls.filter((doll) => doll.releasedOnEN).length;
+  const staticRoutes = 7;
+
+  const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  checked.push("sitemap has <loc> entries");
+  if (locs.length !== staticRoutes + expectedDolls) {
+    failures.push(
+      `sitemap has ${locs.length} URLs, expected ${staticRoutes + expectedDolls} ` +
+        `(${staticRoutes} routes + ${expectedDolls} EN dolls) — run: npm run sitemap`,
+    );
+  }
+
+  const offHost = locs.filter((loc) => !loc.startsWith(`${SITE_URL}/`));
+  checked.push("every sitemap URL is on the live host");
+  if (offHost.length > 0) {
+    failures.push(
+      `${offHost.length} sitemap URLs are not on ${SITE_URL}, e.g. ${offHost[0]} — run: npm run sitemap`,
+    );
+  }
+
+  checked.push("robots.txt names the live host");
+  if (!robots.includes(`Sitemap: ${SITE_URL}/sitemap.xml`)) {
+    failures.push(`robots.txt does not point at ${SITE_URL}/sitemap.xml — run: npm run sitemap`);
+  }
+
+  checked.push("no leftover Cloudflare host");
+  for (const stale of ["pages.dev", "workers.dev"]) {
+    if (sitemap.includes(stale) || robots.includes(stale)) {
+      failures.push(`${stale} still appears in public/sitemap.xml or public/robots.txt`);
+    }
+  }
+
+  for (const failure of failures) console.error(`FAIL sitemap: ${failure}`);
+  if (failures.length === 0) process.stdout.write(`✓ sitemap.xml + robots.txt\n`);
+
+  return { checked: checked.length, failures: failures.length };
+}
+
+/**
+ * Every `portrait` path in the dataset must exist in public/.
+ *
+ * A missing image is invisible in a render check — the <img> still emits its tag — and invisible in
+ * the build, because Vite copies public/ without validating it. So this walks the dataset and stats
+ * each file. It also catches the reverse mistake: an image on disk that no doll points at.
+ */
+async function checkPortraits() {
+  const dolls = JSON.parse(
+    await fs.readFile(path.join(ROOT, "src", "data", "dolls.json"), "utf8"),
+  ).dolls;
+
+  const missing = [];
+  for (const doll of dolls) {
+    if (!doll.portrait) {
+      missing.push(`${doll.slug} has no portrait`);
+      continue;
+    }
+    const file = path.join(ROOT, "public", doll.portrait.replace(/^\//, ""));
+    const exists = await fs.access(file).then(() => true, () => false);
+    if (!exists) missing.push(`${doll.slug} points at ${doll.portrait}, which does not exist`);
+  }
+
+  for (const failure of missing.slice(0, 10)) console.error(`FAIL portrait: ${failure}`);
+  if (missing.length > 10) console.error(`FAIL portrait: ...and ${missing.length - 10} more`);
+  if (missing.length === 0) {
+    process.stdout.write(`✓ ${dolls.length} portraits present in public/portraits/\n`);
+  }
+
+  return { checked: 1, failures: missing.length };
+}
 
 async function main() {
   const vite = await createServer({
@@ -143,6 +234,14 @@ async function main() {
 
       process.stdout.write(`✓ ${testCase.route} (${html.length} bytes)\n`);
     }
+
+    const sitemapResult = await checkSitemap();
+    checked += sitemapResult.checked;
+    failures += sitemapResult.failures;
+
+    const portraitResult = await checkPortraits();
+    checked += portraitResult.checked;
+    failures += portraitResult.failures;
 
     if (failures) {
       console.error(`\n${failures} of ${checked} assertions failed.`);

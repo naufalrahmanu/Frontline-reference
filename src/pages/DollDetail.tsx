@@ -3,6 +3,7 @@ import { Link, useParams } from "react-router-dom";
 import { dollBySlug, dolls, loadSkills, loadedSkills, skillsOf } from "../lib/data.ts";
 import { TileGrid, describeTiles } from "../components/TileGrid.tsx";
 import { SkillPanel } from "../components/SkillPanel.tsx";
+import { Portrait } from "../components/Portrait.tsx";
 import {
   buffedPositions,
   parseAura,
@@ -63,6 +64,7 @@ export function DollDetail() {
       </p>
 
       <div className="doll-head">
+        <Portrait src={doll.portrait} name={doll.name} width={100} />
         <div>
           <h1 style={{ marginBottom: 10 }}>{doll.name}</h1>
           <div className="doll-head__meta">

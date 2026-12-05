@@ -290,35 +290,33 @@ Both are part of `npm run check`.
 - State: URL query params (shareable) + `localStorage` (sticky preferences). Both optional.
 - **No backend.** No auth, no database, no API routes. Formation sharing is URL-encoded.
 - Routing: client-side, but every route must be prerenderable/static so it can be indexed and shared.
-- Deploy: **Cloudflare Workers with static assets** (`npx wrangler deploy`), `*.workers.dev`
-  subdomain. No custom domain, no custom server.
-  - The original plan said "Cloudflare Pages", which is a different product with a different
-    configuration surface. The first real deploy failed because of it: Pages reads the output
-    directory from the dashboard, while `wrangler deploy` reads it from `wrangler.toml`. Without
-    an `[assets]` block Wrangler reports *"Missing entry-point to Worker script or to assets
-    directory"* and the deploy dies after a successful build. See §9.1.
-- Analytics: **Umami or Cloudflare Web Analytics** — cookieless, no consent banner.
+- Deploy: **Vercel**, static build, live at <https://frontline-reference.vercel.app>. No custom
+  domain, no custom server.
+  - Earlier revisions of this spec named Cloudflare Pages, then Cloudflare Workers with static
+    assets (`wrangler`). Both were abandoned: the Workers deploy never ran successfully and its
+    hostname was never known, so every generated URL pointed at a dead host. Vercel is what
+    actually serves the site, and the deploy target now lives in the repo rather than in prose.
+- Analytics: cookieless, no consent banner — **Vercel Web Analytics**, enabled from the Vercel
+  dashboard. It is not injected from this repo, so nothing is loaded until it is turned on there.
 - Analytics decision drives a real decision later: if the doll database gets no traffic, the builder
   gets cut.
 
 ### 9.1 Deploy configuration
 
-`wrangler.toml` declares:
+Vercel reads the build command and output directory from project settings, so the only thing the
+repo has to declare is the SPA fallback, in `vercel.json`:
 
-```toml
-name = "frontline-reference"
-compatibility_date = "2026-11-01"
-
-[assets]
-directory = "./dist"
-not_found_handling = "single-page-application"
+```json
+{ "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }] }
 ```
 
-- `[assets].directory` is what makes `wrangler deploy` upload anything at all. This is the
-  difference between a green build and a working deploy.
-- `not_found_handling` is the *single* declaration of SPA fallback. An earlier version also shipped
-  a `public/_redirects` with a blanket `/* /index.html 200`; that duplicated the rule, so the file
-  was deleted rather than left as a second, competing source of truth.
+- The rewrite is the *single* declaration of SPA fallback. An earlier version also shipped a
+  `public/_redirects` with a blanket `/* /index.html 200`; that duplicated the rule, so the file was
+  deleted rather than left as a second, competing source of truth.
+- Without it, only `/` resolves: every other route is a client-side path with no file behind it, so
+  Vercel answers with its own `404 NOT_FOUND`. This was the live state before the rewrite was added.
+- The canonical host is declared once, in `scripts/build-sitemap.mjs`, and `check:render` asserts
+  that `public/sitemap.xml` and `public/robots.txt` still agree with it.
 - There is deliberately no `main` entry: the site has no server-side code.
 
 ## 10. Responsive strategy

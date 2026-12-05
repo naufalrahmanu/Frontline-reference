@@ -28,6 +28,10 @@ worth sharing on clear terms.
 Game names, marks and artwork belong to Sunborn Network Technology / MICA Team. Nothing here grants
 any right to Girls' Frontline itself. This project is unofficial and non-commercial.
 
+The `portrait` field in `dolls.json` points at thumbnails in `public/portraits/`. Those images are
+not covered by CC BY-SA 3.0 — they are the rights holders' artwork, reproduced for a non-commercial
+fan reference with attribution. Reusing this repository's data does not give you the images.
+
 ## Regenerating
 
 Both files are generated, not hand-written:

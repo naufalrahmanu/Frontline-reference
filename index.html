@@ -17,16 +17,10 @@
     <meta property="og:type" content="website" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <!--
-      Analytics: Cloudflare Web Analytics. Cookieless, no fingerprinting, no consent banner
-      needed, and it answers the one question that decides the builder's fate - does anyone
-      actually use the doll database? (SPEC 9) Replace the token with the one from the Pages
-      project; leaving the placeholder is harmless, it just never reports.
+      Analytics is Vercel Web Analytics, enabled from the Vercel dashboard (SPEC 9). It is injected
+      there, not here, so this file loads no third-party script. An earlier revision hard-coded a
+      Cloudflare beacon with a placeholder token: wrong product, and it never reported anything.
     -->
-    <script
-      defer
-      src="https://static.cloudflareinsights.com/beacon.min.js"
-      data-cf-beacon='{"token": "REPLACE_WITH_PAGES_ANALYTICS_TOKEN"}'
-    ></script>
   </head>
   <body>
     <div id="root"></div>

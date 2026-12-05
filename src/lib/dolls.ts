@@ -64,9 +64,12 @@ export interface Doll {
    * at load time in `data.ts`, not by the doll extractor.
    */
   skills?: DollSkill[];
-  /** Reserved for v1.1; always null in v1. See SPEC §6. */
+  /**
+   * Public path of the self-hosted thumbnail, e.g. "/portraits/kar98k.webp", or null when no image
+   * was found on the wiki. Written by `scripts/fetch-portraits.mjs`.
+   */
   portrait: string | null;
-  /** Wiki file name the portrait would come from, kept so v1.1 needs no re-crawl. */
+  /** Wiki file name the portrait came from, e.g. "Kar98k_S.png". */
   portraitSource: string | null;
   source: string;
 }
@@ -132,6 +135,8 @@ export interface DollData {
     releasedOnEN: number;
     fields: string[];
     note: string;
+    /** Present once portraits have been fetched; absent in a dataset that has none. */
+    portraits?: { count: number; note: string };
   };
   dolls: Doll[];
 }

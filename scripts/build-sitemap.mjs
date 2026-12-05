@@ -7,16 +7,21 @@
  * than hand-listed, so it can never drift out of sync with what actually exists.
  *
  * Run:  node scripts/build-sitemap.mjs [--base https://example.com]
+ *
+ * The canonical host is SITE_URL (see site-url.mjs). It is the single place the deployed origin is
+ * written down: robots.txt, the sitemap and the check:render assertions all read it from there, so
+ * a stale host cannot come back in one file while the others move on.
  */
 
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { SITE_URL } from "./site-url.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
 const baseArg = process.argv.indexOf("--base");
-const BASE = (baseArg >= 0 ? process.argv[baseArg + 1] : "https://frontline-reference.pages.dev").replace(/\/$/, "");
+const BASE = (baseArg >= 0 ? process.argv[baseArg + 1] : SITE_URL).replace(/\/$/, "");
 
 const STATIC_ROUTES = [
   { path: "/", priority: "1.0", changefreq: "monthly" },
@@ -75,10 +80,20 @@ ${urls.join("\n")}
   const out = path.join(ROOT, "public", "sitemap.xml");
   await fs.writeFile(out, xml, "utf8");
 
+  // robots.txt is generated too. It names the same host, so leaving it hand-written meant the
+  // two files could disagree — which is exactly what happened when the host changed.
+  const robots = `User-agent: *
+Allow: /
+
+Sitemap: ${BASE}/sitemap.xml
+`;
+  await fs.writeFile(path.join(ROOT, "public", "robots.txt"), robots, "utf8");
+
   console.log(`wrote public/sitemap.xml — ${urls.length} URLs (${lastmod})`);
+  console.log(`wrote public/robots.txt`);
   console.log(`  base: ${BASE}`);
-  if (BASE.includes("frontline-reference.pages.dev")) {
-    console.log("  note: change the base with --base <url> once the real domain is known");
+  if (BASE !== SITE_URL) {
+    console.log(`  warning: base differs from the live site (${SITE_URL}) — pass no --base to match`);
   }
 }
 
