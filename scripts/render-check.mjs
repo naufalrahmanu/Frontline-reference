@@ -34,8 +34,9 @@ const CASES = [
   },
   {
     route: "/dolls",
-    must: ["T-Dolls", "Kar98k", "M4A1", "Rarity", "/portraits/kar98k.webp"],
-    minOccurrences: [{ needle: "<tr>", count: 100 }],
+    // The page is a portrait gallery, not a table: one card per doll that has artwork.
+    must: ["T-Dolls", "Kar98k", "M4A1", "doll-gallery", "/portraits/kar98k.webp"],
+    minOccurrences: [{ needle: 'class="doll-card"', count: 100 }],
   },
   {
     route: "/dolls/kar98k",

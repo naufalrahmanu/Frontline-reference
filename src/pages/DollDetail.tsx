@@ -64,7 +64,7 @@ export function DollDetail() {
       </p>
 
       <div className="doll-head">
-        <Portrait src={doll.portrait} name={doll.name} width={100} />
+        <Portrait src={doll.portrait} name={doll.name} width={100} eager />
         <div>
           <h1 style={{ marginBottom: 10 }}>{doll.name}</h1>
           <div className="doll-head__meta">
