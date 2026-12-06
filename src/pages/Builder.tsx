@@ -5,6 +5,7 @@ import {
   ALL_POSITIONS,
   GRID_DISPLAY_ORDER,
   buffedPositions,
+  coverageOf,
   incomingBuffs,
   parseAura,
   acceptsAura,
@@ -12,6 +13,7 @@ import {
   type Placement,
   type Position,
 } from "../lib/echelon.ts";
+import { recommendAllies } from "../lib/recommend.ts";
 import { fmtInt } from "../lib/format.ts";
 
 /**
@@ -40,6 +42,9 @@ export function Builder() {
   const [params, setParams] = useSearchParams();
   const [selected, setSelected] = useState<string | null>(null);
   const [filter, setFilter] = useState("");
+  /** Cell under the cursor while a doll is picked, and the cell a drag started from. */
+  const [hoverPos, setHoverPos] = useState<Position | null>(null);
+  const [dragFrom, setDragFrom] = useState<Position | null>(null);
 
   // URL format: ?f=slug@pos,slug@pos — stable and human-readable.
   const formation = useMemo<Placement[]>(() => {
@@ -78,6 +83,56 @@ export function Builder() {
     writeFormation({ ...placed, [position]: slug });
   }
 
+  /** Move the doll on `from` onto `to`, swapping whoever is already there. */
+  function moveOrSwap(from: Position, to: Position) {
+    const next = { ...placed };
+    const moving = next[from];
+    next[from] = next[to];
+    next[to] = moving;
+    writeFormation(next);
+  }
+
+  const selectedDoll = selected ? dollBySlug(selected) : undefined;
+
+  /**
+   * Where the picked doll's aura would land if dropped on the hovered cell.
+   *
+   * The pattern translates with the doll, so "does she cover this cell" cannot be answered
+   * without knowing where she stands — which is exactly why the preview follows the cursor.
+   */
+  const preview = useMemo<Set<Position>>(() => {
+    if (!selectedDoll || hoverPos === null) return new Set();
+    return new Set(buffedPositions(selectedDoll, hoverPos));
+  }, [selectedDoll, hoverPos]);
+
+  /**
+   * Per cell: who covers it, and whether the occupant can accept that aura.
+   *
+   * This is the information a player cannot read off the in-game screen — a covered tile with a
+   * class that cannot use the buff looks identical to a useful one.
+   */
+  const coverage = useMemo(() => {
+    const map = new Map<Position, Array<{ name: string; position: Position; ok: boolean | null }>>();
+    for (const pos of ALL_POSITIONS) {
+      const occupant = placed[pos] ? dollBySlug(placed[pos]!) : undefined;
+      map.set(
+        pos,
+        coverageOf(pos, formation, dollBySlug).map((source) => ({
+          name: source.doll.name,
+          position: source.position,
+          // null on an empty cell: coverage matters only once someone stands there.
+          ok: occupant ? acceptsAura(parseAura(source.doll.aura), occupant) : null,
+        })),
+      );
+    }
+    return map;
+  }, [formation, placed]);
+
+  const suggestions = useMemo(
+    () => recommendAllies(formation, dollBySlug, enDolls),
+    [formation],
+  );
+
   const candidates = useMemo(() => {
     const q = filter.trim().toLowerCase();
     if (!q) return enDolls.slice(0, 60);
@@ -104,7 +159,7 @@ export function Builder() {
       <div className="notice">
         <strong>What this calculates.</strong> Tile coverage with each doll&apos;s pattern shifted to
         her cell, plus the aggregated aura each doll receives after class filtering — an AR only
-        gets a buff whose "Affects" line includes ARs. It does not simulate damage, validate
+        gets a buff whose &quot;Affects&quot; line includes ARs. It does not simulate damage, validate
         composition, or check CE requirements; those are v1.1.
       </div>
 
@@ -119,30 +174,74 @@ export function Builder() {
             {GRID_DISPLAY_ORDER.map((pos) => {
               const slug = placed[pos];
               const doll = slug ? dollBySlug(slug) : undefined;
+              const covered = coverage.get(pos) ?? [];
+              const isPreview = preview.has(pos);
+              const isOrigin = Boolean(selectedDoll) && hoverPos === pos;
+
+              const classes = ["builder-cell"];
+              if (doll) classes.push("builder-cell--filled");
+              if (isPreview) classes.push("builder-cell--preview");
+              if (isOrigin) classes.push("builder-cell--preview-origin");
+
+              const coveredText = covered.length
+                ? ` Covered by ${covered.map((c) => `${c.name} (${c.position})`).join(", ")}.`
+                : "";
+
               return (
                 <button
                   key={pos}
                   type="button"
-                  className={`builder-cell ${doll ? "builder-cell--filled" : ""}`}
+                  className={classes.join(" ")}
+                  draggable={Boolean(doll)}
+                  onDragStart={(e) => {
+                    if (!doll) return;
+                    e.dataTransfer.setData("text/plain", doll.slug);
+                    e.dataTransfer.effectAllowed = "move";
+                    setDragFrom(pos);
+                  }}
+                  onDragEnd={() => setDragFrom(null)}
+                  onDragOver={(e) => e.preventDefault()}
+                  onMouseEnter={() => setHoverPos(pos)}
+                  onMouseLeave={() => setHoverPos(null)}
                   onClick={() => {
                     if (selected) place(pos, selected);
                     else if (doll) place(pos, null);
                     setSelected(null);
                   }}
-                  onDragOver={(e) => {
-                    if (selected) e.preventDefault();
-                  }}
                   onDrop={(e) => {
                     e.preventDefault();
                     const dropped = selected ?? e.dataTransfer.getData("text/plain");
-                    if (dropped) place(pos, dropped);
+                    const from = dragFrom;
                     setSelected(null);
+                    setDragFrom(null);
+                    if (!dropped) return;
+                    // A drag that started on another cell moves or swaps instead of placing.
+                    if (from !== null && from !== pos) moveOrSwap(from, pos);
+                    else place(pos, dropped);
                   }}
-                  title={doll ? `${doll.name} on cell ${pos}` : `Empty cell ${pos}`}
-                  aria-label={`Cell ${pos}${doll ? `, ${doll.name}` : ", empty"}`}
+                  title={
+                    doll
+                      ? `${doll.name} on cell ${pos}.${coveredText}`
+                      : `Empty cell ${pos}.${coveredText}`
+                  }
+                  aria-label={`Cell ${pos}${doll ? `, ${doll.name}` : ", empty"}.${coveredText}`}
                 >
                   <span className="builder-cell__pos">{pos}</span>
                   <span className="builder-cell__name">{doll ? doll.name : "+"}</span>
+                  {covered.length > 0 && (
+                    <span className="builder-cell__cov" aria-hidden>
+                      {covered.map((c) => (
+                        <span
+                          key={c.position}
+                          className={`cov-dot ${
+                            c.ok === null ? "" : c.ok ? "cov-dot--ok" : "cov-dot--wasted"
+                          }`}
+                        >
+                          {c.position}
+                        </span>
+                      ))}
+                    </span>
+                  )}
                 </button>
               );
             })}
@@ -150,7 +249,10 @@ export function Builder() {
 
           <p className="small faint" style={{ margin: "12px 0 0" }}>
             Cells are drawn in the same layout as the doll pages (7 8 9 across the top). Pick a doll
-            on the right, then click a cell, or drag one in. Click a filled cell to clear it.
+            on the right, then click a cell, or drag one in. Drag a doll from one cell to another to
+            move or swap it. Click a filled cell to clear it. Numbers in the corner of a cell are the
+            dolls buffing it — green means the occupant accepts that aura, red means she cannot use
+            it.
           </p>
 
           {filled > 0 && (
@@ -167,6 +269,34 @@ export function Builder() {
 
         <section className="card">
           <h2 style={{ marginTop: 0, fontSize: "1rem" }}>Available dolls</h2>
+
+          {suggestions.length > 0 && (
+            <div style={{ marginBottom: 14 }}>
+              <p className="small faint" style={{ margin: "0 0 5px" }}>
+                Suggested next — ranked by aura synergy with what you have placed.{" "}
+                <span className="faint">↑ she buffs your dolls · ↓ they buff her.</span>
+              </p>
+              <div className="builder-pool builder-pool--suggest">
+                {suggestions.map((s) => (
+                  <button
+                    key={s.doll.slug}
+                    type="button"
+                    onClick={() => setSelected(selected === s.doll.slug ? null : s.doll.slug)}
+                    className={`builder-chip builder-chip--suggest ${
+                      selected === s.doll.slug ? "builder-chip--selected" : ""
+                    }`}
+                    title={`${s.doll.name} at cell ${s.position}: buffs ${s.buffs}, is buffed by ${s.receives}`}
+                  >
+                    {s.doll.name}
+                    <span className="chip-synergy">
+                      ↑{s.buffs} ↓{s.receives}
+                    </span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
+
           <div className="field" style={{ marginBottom: 10 }}>
             <input
               type="search"
@@ -183,6 +313,7 @@ export function Builder() {
                 draggable
                 onDragStart={(e) => {
                   e.dataTransfer.setData("text/plain", d.slug);
+                  setDragFrom(null);
                   setSelected(d.slug);
                 }}
                 onClick={() => setSelected(selected === d.slug ? null : d.slug)}

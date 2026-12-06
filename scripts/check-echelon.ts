@@ -19,6 +19,7 @@ import {
   type Placement,
   type Position,
 } from "../src/lib/echelon.ts";
+import { recommendAllies } from "../src/lib/recommend.ts";
 import type { Doll, Classification } from "../src/lib/dolls.ts";
 
 let failures = 0;
@@ -268,6 +269,77 @@ for (const at of ALL_POSITIONS) {
 // A doll covering all 8 neighbours: in the centre all 8 stay; in a corner only 3 remain.
 eq("full-aura doll at 5 covers 8 cells", buffedPositions(corner, 5 as Position).length, 8);
 eq("full-aura doll at 1 covers 3 cells", buffedPositions(corner, 1 as Position).length, 3);
+
+// ---------------------------------------------------------------------------
+// 8. Ally recommendations.
+//
+// The builder's "Suggested next" list is the one place the UI states an opinion, so its ordering
+// is worth pinning down: it must prefer an aura that actually reaches and admits the dolls already
+// placed, and it must not pad the list with dolls that help nobody.
+// ---------------------------------------------------------------------------
+
+const everything = [1, 1, 1, 1, 0, 1, 1, 1, 1];
+
+const placedAr = doll(
+  "Placed AR",
+  everything,
+  ["Affects all guns", "Increases damage by 10%"],
+  "AR",
+);
+const helpsAr = doll(
+  "Helps AR",
+  everything,
+  ["Affects assault rifles", "Increases damage by 20%"],
+  "HG",
+);
+const helpsMg = doll(
+  "Helps MG",
+  everything,
+  ["Affects machine guns", "Increases damage by 20%"],
+  "HG",
+);
+const noAura = doll("No Aura", everything, [], "HG");
+
+const onePlaced: Placement[] = [{ dollSlug: placedAr.slug, position: 5 }];
+const recLib = new Map(
+  [placedAr, helpsAr, helpsMg, noAura].map((d) => [d.slug, d]),
+);
+const bySlugRec = (slug: string) => recLib.get(slug);
+
+ok(
+  "recommend: empty formation suggests nothing",
+  recommendAllies([], bySlugRec, [helpsAr, helpsMg]).length === 0,
+);
+
+const ranked = recommendAllies(onePlaced, bySlugRec, [helpsMg, noAura, helpsAr]);
+eq("recommend: only dolls that synergise are listed", ranked.length, 2);
+eq("recommend: the aura that admits the placed class wins", ranked[0]?.doll.name, "Helps AR");
+ok(
+  "recommend: the inconsistent aura ranks below",
+  ranked[1]?.doll.name === "Helps MG" && ranked[0]!.score > ranked[1]!.score,
+  JSON.stringify(ranked.map((r) => `${r.doll.name}:${r.score}`)),
+);
+ok(
+  "recommend: a doll with no aura is never suggested",
+  !ranked.some((r) => r.doll.name === "No Aura"),
+);
+ok(
+  "recommend: an already-placed doll is never suggested",
+  !recommendAllies(onePlaced, bySlugRec, [placedAr, helpsAr]).some(
+    (r) => r.doll.slug === placedAr.slug,
+  ),
+);
+
+// A full board has no free cell, so there is nothing to recommend into.
+const fullFormation: Placement[] = ALL_POSITIONS.map((position, i) => ({
+  dollSlug: i === 0 ? placedAr.slug : i === 1 ? helpsAr.slug : `filler-${i}`,
+  position,
+}));
+eq(
+  "recommend: a full formation suggests nothing",
+  recommendAllies(fullFormation, bySlugRec, [helpsMg]).length,
+  0,
+);
 
 // ---------------------------------------------------------------------------
 

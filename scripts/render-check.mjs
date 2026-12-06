@@ -81,7 +81,17 @@ const CASES = [
   },
   {
     route: "/builder?f=m4a1@1,ump45@2",
-    must: ["What each doll receives", "M4A1", "UMP45", "Wasted auras"],
+    // Once dolls are placed, the grid must explain itself: coverage markers in the cells and a
+    // ranked suggestion list. Both are rendered server-side, so a regression is visible here.
+    must: [
+      "What each doll receives",
+      "M4A1",
+      "UMP45",
+      "Wasted auras",
+      "cov-dot",
+      "Suggested next",
+      "chip-synergy",
+    ],
   },
   {
     route: "/presets",

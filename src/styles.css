@@ -826,6 +826,64 @@ input[type="search"] {
   word-break: break-word;
 }
 
+/* Who is buffing this cell, and can the occupant use it. */
+.builder-cell__cov {
+  position: absolute;
+  right: 3px;
+  bottom: 2px;
+  display: flex;
+  gap: 2px;
+}
+
+.cov-dot {
+  font-family: var(--mono);
+  font-size: 0.55rem;
+  line-height: 1.3;
+  padding: 0 2px;
+  border-radius: 2px;
+  background: #2a241c;
+  color: var(--ink-faint);
+}
+
+.cov-dot--ok {
+  background: #16241a;
+  color: var(--green);
+}
+
+.cov-dot--wasted {
+  background: #241618;
+  color: var(--red);
+}
+
+/* Where the picked doll's aura would land if dropped on the hovered cell. */
+.builder-cell--preview {
+  background: #2a2416;
+  border-color: var(--amber-dim);
+}
+
+.builder-cell--preview-origin {
+  border-color: var(--amber);
+  box-shadow: inset 0 0 0 1px var(--amber);
+}
+
+.builder-pool--suggest {
+  max-height: none;
+  margin-bottom: 2px;
+}
+
+.builder-chip--suggest {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border-color: var(--amber-dim);
+}
+
+.chip-synergy {
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  color: var(--ink-faint);
+}
+
 .builder-pool {
   display: flex;
   flex-wrap: wrap;
