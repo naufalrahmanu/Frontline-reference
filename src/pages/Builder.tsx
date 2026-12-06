@@ -15,6 +15,8 @@ import {
 } from "../lib/echelon.ts";
 import { recommendAllies } from "../lib/recommend.ts";
 import { fmtInt } from "../lib/format.ts";
+import { CLASSIFICATIONS, type Classification } from "../lib/dolls.ts";
+import { Portrait } from "../components/Portrait.tsx";
 
 /**
  * Formation builder.
@@ -41,7 +43,10 @@ const EMPTY: Record<Position, string | null> = {
 export function Builder() {
   const [params, setParams] = useSearchParams();
   const [selected, setSelected] = useState<string | null>(null);
-  const [filter, setFilter] = useState("");
+  /** Picker filters. Same three as the doll gallery, so the two pages behave identically. */
+  const [query, setQuery] = useState("");
+  const [cls, setCls] = useState<Classification | "all">("all");
+  const [rarity, setRarity] = useState<number | "all">("all");
   /** Cell under the cursor while a doll is picked, and the cell a drag started from. */
   const [hoverPos, setHoverPos] = useState<Position | null>(null);
   const [dragFrom, setDragFrom] = useState<Position | null>(null);
@@ -133,17 +138,21 @@ export function Builder() {
     [formation],
   );
 
+  /**
+   * The picker.
+   *
+   * It used to show the first 60 dolls and stop, which silently hid three quarters of the roster
+   * behind a name search that also matched a class only on an exact string. Filters do that job
+   * now, so nothing is truncated.
+   */
   const candidates = useMemo(() => {
-    const q = filter.trim().toLowerCase();
-    if (!q) return enDolls.slice(0, 60);
-    return enDolls
-      .filter(
-        (d) =>
-          d.name.toLowerCase().includes(q) ||
-          d.classification?.toLowerCase() === q,
-      )
-      .slice(0, 60);
-  }, [filter]);
+    const q = query.trim().toLowerCase();
+    return enDolls.filter((d) => {
+      if (cls !== "all" && d.classification !== cls) return false;
+      if (rarity !== "all" && d.rarity !== rarity) return false;
+      return !q || d.name.toLowerCase().includes(q);
+    });
+  }, [query, cls, rarity]);
 
   const filled = formation.length;
 
@@ -297,34 +306,92 @@ export function Builder() {
             </div>
           )}
 
-          <div className="field" style={{ marginBottom: 10 }}>
-            <input
-              type="search"
-              placeholder="Filter by name or class (AR, RF, …)"
-              value={filter}
-              onChange={(e) => setFilter(e.target.value)}
-            />
-          </div>
-          <div className="builder-pool">
-            {candidates.map((d) => (
-              <button
-                key={d.slug}
-                type="button"
-                draggable
-                onDragStart={(e) => {
-                  e.dataTransfer.setData("text/plain", d.slug);
-                  setDragFrom(null);
-                  setSelected(d.slug);
-                }}
-                onClick={() => setSelected(selected === d.slug ? null : d.slug)}
-                className={`builder-chip ${selected === d.slug ? "builder-chip--selected" : ""}`}
-                title={`${d.classification ?? "?"} ${d.rarity ?? d.rarityLabel ?? "?"}★`}
+          <div className="controls" style={{ marginBottom: 10 }}>
+            <div className="field">
+              <label htmlFor="pick-search">Search</label>
+              <input
+                id="pick-search"
+                type="search"
+                placeholder="Doll name"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+              />
+            </div>
+
+            <div className="field">
+              <label htmlFor="pick-class">Class</label>
+              <select
+                id="pick-class"
+                value={cls}
+                onChange={(e) => setCls(e.target.value as Classification | "all")}
               >
-                {d.name}
-              </button>
-            ))}
-            {candidates.length === 0 && <p className="small faint">No match.</p>}
+                <option value="all">All classes</option>
+                {CLASSIFICATIONS.map((c) => (
+                  <option key={c} value={c}>
+                    {c}
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            <div className="field">
+              <label htmlFor="pick-rarity">Rarity</label>
+              <select
+                id="pick-rarity"
+                value={rarity}
+                onChange={(e) =>
+                  setRarity(e.target.value === "all" ? "all" : Number(e.target.value))
+                }
+              >
+                <option value="all">All rarities</option>
+                {[2, 3, 4, 5].map((r) => (
+                  <option key={r} value={r}>
+                    {r}★
+                  </option>
+                ))}
+              </select>
+            </div>
           </div>
+
+          <p className="small faint" style={{ margin: "0 0 8px" }}>
+            {candidates.length === enDolls.length
+              ? `${enDolls.length} dolls`
+              : `${candidates.length} of ${enDolls.length} dolls`}
+          </p>
+
+          {candidates.length === 0 ? (
+            <p className="small faint">No match.</p>
+          ) : (
+            <ul className="doll-gallery doll-gallery--scroll">
+              {candidates.map((d) => (
+                <li key={d.slug}>
+                  <button
+                    type="button"
+                    draggable
+                    onDragStart={(e) => {
+                      e.dataTransfer.setData("text/plain", d.slug);
+                      setDragFrom(null);
+                      setSelected(d.slug);
+                    }}
+                    onClick={() => setSelected(selected === d.slug ? null : d.slug)}
+                    className={`doll-card doll-card--pick ${
+                      selected === d.slug ? "doll-card--selected" : ""
+                    }`}
+                    aria-label={`${d.name}, ${d.classification ?? "unknown class"}`}
+                    aria-pressed={selected === d.slug}
+                    title={`${d.classification ?? "?"} ${d.rarity ?? d.rarityLabel ?? "?"}★ — drag onto a cell, or click to select`}
+                  >
+                    <Portrait src={d.portrait} name={d.name} />
+                    <span className="doll-card__name">{d.name}</span>
+                    <span className="doll-card__meta">
+                      {d.classification ?? "—"}
+                      {d.rarity ? ` · ${d.rarity}★` : ""}
+                    </span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
           {selected && (
             <p className="small" style={{ color: "var(--amber)", margin: "10px 0 0" }}>
               Selected: {dollBySlug(selected)?.name} — now click a cell.

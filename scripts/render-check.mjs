@@ -77,7 +77,10 @@ const CASES = [
   },
   {
     route: "/builder",
-    must: ["Echelon builder", "Grid", "Available dolls", "class filtering"],
+    // The picker is a filtered card grid, not a truncated chip list: the search field and at least
+    // a screenful of portrait cards must be in the server output.
+    must: ["Echelon builder", "Grid", "Available dolls", "class filtering", "pick-search"],
+    minOccurrences: [{ needle: 'class="doll-card doll-card--pick', count: 12 }],
   },
   {
     route: "/builder?f=m4a1@1,ump45@2",

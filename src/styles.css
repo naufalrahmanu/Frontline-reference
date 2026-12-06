@@ -629,6 +629,30 @@ input[type="search"] {
   letter-spacing: 0.02em;
 }
 
+/* The builder's picker reuses the gallery card as a <button>: it selects and drags rather than
+   navigating. Scrolling is capped so the grid column stays a fixed height next to the 3×3 grid. */
+.doll-gallery--scroll {
+  max-height: 460px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+button.doll-card {
+  width: 100%;
+  font: inherit;
+  background: none;
+  border: 1px solid transparent;
+  cursor: grab;
+}
+
+.doll-card--selected,
+.doll-card--selected:hover,
+.doll-card--selected:focus-visible {
+  border-color: var(--amber);
+  background: #241d15;
+  color: var(--ink);
+}
+
 /* ---------- doll detail ---------- */
 
 .doll-head {
