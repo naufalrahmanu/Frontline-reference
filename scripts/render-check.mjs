@@ -93,7 +93,8 @@ const CASES = [
       "Wasted auras",
       "cov-dot",
       "Suggested next",
-      "chip-synergy",
+      "doll-gallery--suggest",
+      "doll-card__synergy",
     ],
   },
   {

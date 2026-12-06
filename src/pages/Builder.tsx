@@ -285,24 +285,33 @@ export function Builder() {
                 Suggested next — ranked by aura synergy with what you have placed.{" "}
                 <span className="faint">↑ she buffs your dolls · ↓ they buff her.</span>
               </p>
-              <div className="builder-pool builder-pool--suggest">
+              <ul className="doll-gallery doll-gallery--suggest">
                 {suggestions.map((s) => (
-                  <button
-                    key={s.doll.slug}
-                    type="button"
-                    onClick={() => setSelected(selected === s.doll.slug ? null : s.doll.slug)}
-                    className={`builder-chip builder-chip--suggest ${
-                      selected === s.doll.slug ? "builder-chip--selected" : ""
-                    }`}
-                    title={`${s.doll.name} at cell ${s.position}: buffs ${s.buffs}, is buffed by ${s.receives}`}
-                  >
-                    {s.doll.name}
-                    <span className="chip-synergy">
-                      ↑{s.buffs} ↓{s.receives}
-                    </span>
-                  </button>
+                  <li key={s.doll.slug}>
+                    <button
+                      type="button"
+                      draggable
+                      onDragStart={(e) => {
+                        e.dataTransfer.setData("text/plain", s.doll.slug);
+                        setDragFrom(null);
+                        setSelected(s.doll.slug);
+                      }}
+                      onClick={() => setSelected(selected === s.doll.slug ? null : s.doll.slug)}
+                      className={`doll-card doll-card--pick doll-card--suggest ${
+                        selected === s.doll.slug ? "doll-card--selected" : ""
+                      }`}
+                      aria-pressed={selected === s.doll.slug}
+                      title={`${s.doll.name}, best on cell ${s.position}: buffs ${s.buffs}, is buffed by ${s.receives} — drag onto a cell, or click to select`}
+                    >
+                      <Portrait src={s.doll.portrait} name={s.doll.name} />
+                      <span className="doll-card__name">{s.doll.name}</span>
+                      <span className="doll-card__synergy">
+                        cell {s.position} · ↑{s.buffs} ↓{s.receives}
+                      </span>
+                    </button>
+                  </li>
                 ))}
-              </div>
+              </ul>
             </div>
           )}
 
