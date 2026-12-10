@@ -128,7 +128,7 @@ export function Farming() {
 
       <AssumptionPanel value={assumptions} onChange={setAssumptions} />
 
-      <div className="controls">
+      <div className="controls toolbar">
         <div className="field">
           <label htmlFor="farm-search">Search</label>
           <input
@@ -167,7 +167,7 @@ export function Farming() {
         </label>
       </div>
 
-      <div className="controls" style={{ marginBottom: 12 }}>
+      <div className="controls controls--views" style={{ marginBottom: 12 }}>
         <span className="faint small" style={{ alignSelf: "center" }}>
           View:
         </span>
@@ -293,7 +293,7 @@ function MapCell({ map }: { map: MapRaw }) {
         </span>
       )}
       {map.manualOverride && (
-        <span className="badge badge--amber" style={{ marginLeft: 6 }} title={map.manualOverride.note}>
+        <span className="badge" style={{ marginLeft: 6 }} title={map.manualOverride.note}>
           source override
         </span>
       )}
@@ -334,10 +334,16 @@ function RankingTable({ rows, metric }: { rows: ReturnType<typeof rankMaps>; met
               <td>
                 <MapCell map={row.map} />
               </td>
-              <td className="num" style={{ color: metric === "expPerResource" ? "var(--amber)" : undefined }}>
+              <td
+                className="num"
+                style={{ color: metric === "expPerResource" ? "var(--primary-text)" : undefined }}
+              >
                 {fmtDecimal(row.expPerResource)}
               </td>
-              <td className="num" style={{ color: metric === "expPerHour" ? "var(--amber)" : undefined }}>
+              <td
+                className="num"
+                style={{ color: metric === "expPerHour" ? "var(--primary-text)" : undefined }}
+              >
                 {fmtCompact(row.expPerHour)}
               </td>
               <td className="num">{fmtInt(row.resourcesPerHour)}</td>

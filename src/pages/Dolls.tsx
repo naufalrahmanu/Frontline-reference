@@ -46,7 +46,7 @@ export function Dolls() {
         she covers, and which dolls can buff her.
       </p>
 
-      <div className="controls">
+      <div className="controls toolbar">
         <div className="field">
           <label htmlFor="doll-search">Search</label>
           <input

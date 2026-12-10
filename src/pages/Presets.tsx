@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { dollBySlug } from "../lib/data.ts";
 import { TileGrid } from "../components/TileGrid.tsx";
+import { Portrait } from "../components/Portrait.tsx";
 import {
   GRID_DISPLAY_ORDER,
   buffedPositions,
@@ -185,7 +186,7 @@ function PresetCard({ preset }: { preset: Preset }) {
         <span className={coverage.buffedDolls > 0 ? "badge badge--green" : "badge badge--red"}>
           {coverage.buffedDolls}/{coverage.total} dolls buffed
         </span>
-        <Link className="badge badge--amber" to={`/builder?f=${encoded}`}>
+        <Link className="badge badge--accent" to={`/builder?f=${encoded}`}>
           open in builder →
         </Link>
       </div>
@@ -202,6 +203,7 @@ function PresetCard({ preset }: { preset: Preset }) {
                   className={`preset-cell ${doll ? "preset-cell--filled" : ""}`}
                 >
                   <span className="builder-cell__pos">{pos}</span>
+                  {doll && <Portrait src={doll.portrait} name={doll.name} width={36} />}
                   <span className="builder-cell__name">{doll ? doll.name : ""}</span>
                 </div>
               );

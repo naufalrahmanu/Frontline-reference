@@ -11,7 +11,7 @@ interface Props {
 /**
  * A doll's tile aura pattern, drawn the way the wiki draws it.
  *
- * The pattern is *relative to the doll*: the dim cell is where she stands and the amber cells
+ * The pattern is *relative to the doll*: the dim cell is where she stands and the accented cells
  * are the tiles she covers. Rendering the raw pattern rather than translating it is deliberate —
  * it is the picture the player already recognises from the game and the wiki. When a doll is
  * placed off-centre the pattern shifts, and the builder shows that shifted result separately.
@@ -43,7 +43,11 @@ export function TileGrid({ tiles, showNumbers = false, label }: Props) {
               kind === "buff" ? "buffed" : kind === "self" ? "her own position" : "empty"
             }`}
           >
-            {kind === "buff" ? (showNumbers ? position : "▮") : showNumbers ? position : ""}
+            {showNumbers ? (
+              position
+            ) : kind === "buff" ? (
+              <span className="tilegrid__dot" aria-hidden="true" />
+            ) : null}
           </div>
         );
       })}

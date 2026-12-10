@@ -95,14 +95,14 @@ function SkillGroupBlock({ group }: { group: ReturnType<typeof groupSkills>[numb
       </p>
 
       {skill.isPlaceholder && (
-        <p className="small" style={{ color: "var(--amber)", margin: "0 0 8px" }}>
+        <p className="small" style={{ color: "var(--primary-text)", margin: "0 0 8px" }}>
           This skill entry is an unfinished placeholder on IOP Wiki — not real game data. It is
           shown as-is rather than invented.
         </p>
       )}
 
       {resolved.unresolved.length > 0 && (
-        <p className="small" style={{ color: "var(--red)", margin: "0 0 8px" }}>
+        <p className="small" style={{ color: "var(--danger-text)", margin: "0 0 8px" }}>
           Wiki has no value for {resolved.unresolved.map((u) => `$${u}`).join(", ")} on this skill,
           so the token is left visible rather than removed.
         </p>

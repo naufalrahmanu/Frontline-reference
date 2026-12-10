@@ -37,7 +37,10 @@ try {
   for (const route of routes) {
     const html = await renderRoute(route);
     // Keep only what App renders, so the snapshot is the page and not the SSR wrapper.
-    const body = html.slice(html.indexOf('<div class="shell">'));
+    let body = html.slice(html.indexOf('<div class="shell">'));
+    // Routes are absolute in the app; from .snapshots/ they must climb one level so the portraits
+    // load when the file is opened directly. Without this the snapshot is text-only.
+    body = body.replaceAll('src="/portraits/', 'src="../public/portraits/');
     const doc = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>${route}</title>
 <style>${css}</style></head>

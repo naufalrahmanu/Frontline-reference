@@ -236,6 +236,7 @@ export function Builder() {
                   aria-label={`Cell ${pos}${doll ? `, ${doll.name}` : ", empty"}.${coveredText}`}
                 >
                   <span className="builder-cell__pos">{pos}</span>
+                  {doll && <Portrait src={doll.portrait} name={doll.name} width={42} />}
                   <span className="builder-cell__name">{doll ? doll.name : "+"}</span>
                   {covered.length > 0 && (
                     <span className="builder-cell__cov" aria-hidden>
@@ -402,7 +403,7 @@ export function Builder() {
             </ul>
           )}
           {selected && (
-            <p className="small" style={{ color: "var(--amber)", margin: "10px 0 0" }}>
+            <p className="small" style={{ color: "var(--primary-text)", margin: "10px 0 0" }}>
               Selected: {dollBySlug(selected)?.name} — now click a cell.
             </p>
           )}
@@ -443,7 +444,7 @@ export function Builder() {
                       ) : (
                         buffs.map((b) => (
                           <div key={b.stat} style={{ marginTop: 2 }}>
-                            <span className="mono" style={{ color: "var(--green)" }}>
+                            <span className="mono" style={{ color: "var(--success-text)" }}>
                               +{fmtInt(b.total)}
                               {b.percent ? "%" : ""}
                             </span>{" "}

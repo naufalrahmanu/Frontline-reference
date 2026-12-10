@@ -331,8 +331,12 @@ repo has to declare is the SPA fallback, in `vercel.json`:
 
 - Working title: **Frontline Reference**
 - Neutral, makes no claim of official status, describes exactly what it is.
-- Visual language: dark theme, amber accent, strong typographic hierarchy. Evokes GFL's design
-  language without using its assets.
+- Visual language (revised 2026-12-10): dark SaaS. Near-black canvas (`#010102`), charcoal surface
+  tiers and 1px hairlines for hierarchy, and a single indigo accent (`#5e6ad2`) reserved for primary
+  actions and focus states. Type is Inter-first with negative tracking on headings. This replaces
+  the original amber palette: the amber read as a themed fan page, while one accent plus technical
+  density keeps the data — not the chrome — as the loudest thing on the page. Tokens and components
+  live in `src/styles.css`; the load-bearing rules are recorded at the top of that file.
 - Pages that show GFL content carry a non-affiliation disclaimer.
 
 ## 12. Maintenance

@@ -68,7 +68,7 @@ export function DollDetail() {
         <div>
           <h1 style={{ marginBottom: 10 }}>{doll.name}</h1>
           <div className="doll-head__meta">
-            {doll.classification && <span className="badge badge--amber">{doll.classification}</span>}
+            {doll.classification && <span className="badge">{doll.classification}</span>}
             {doll.rarity ? (
               <span className="badge">{doll.rarity}★</span>
             ) : doll.rarityLabel ? (
@@ -167,7 +167,7 @@ export function DollDetail() {
                 <div key={i} style={{ marginBottom: 8 }}>
                   <div>{raw}</div>
                   {line.value > 0 && line.stat !== "other" && (
-                    <div className="small faint" style={{ fontFamily: "var(--sans)" }}>
+                    <div className="small faint" style={{ fontFamily: "var(--font-sans)" }}>
                       parsed as {STAT_LABEL[line.stat]} {line.value}
                       {line.percent ? "%" : ""}
                     </div>
@@ -232,7 +232,7 @@ function StatRow({ label, range, mod }: { label: string; range: StatRange; mod?:
       <td colSpan={mod === undefined || mod === null ? 2 : 1}>
         {fmtInt(range[0])} → {fmtInt(range[1])}
       </td>
-      {mod !== undefined && mod !== null && <td style={{ color: "var(--green)" }}>{fmtInt(mod)}</td>}
+      {mod !== undefined && mod !== null && <td style={{ color: "var(--success-text)" }}>{fmtInt(mod)}</td>}
     </tr>
   );
 }
@@ -288,7 +288,7 @@ function CoverageByPosition({ doll }: { doll: Doll }) {
         <tbody>
           {rows.map((row) => (
             <tr key={row.at}>
-              <th scope="row" style={{ fontFamily: "var(--mono)" }}>
+              <th scope="row" style={{ fontFamily: "var(--font-mono)" }}>
                 {row.at}
                 {row.at === best.at && row.covered.length > 0 && (
                   <span className="badge badge--green" style={{ marginLeft: 6 }}>
@@ -296,7 +296,7 @@ function CoverageByPosition({ doll }: { doll: Doll }) {
                   </span>
                 )}
               </th>
-              <td style={{ fontFamily: "var(--mono)" }}>
+              <td style={{ fontFamily: "var(--font-mono)" }}>
                 {row.covered.length === 0 ? (
                   <span className="faint">nothing</span>
                 ) : (
